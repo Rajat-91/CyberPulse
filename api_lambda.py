@@ -18,6 +18,7 @@ s3 = boto3.client(
     endpoint_url="https://s3.ap-southeast-2.amazonaws.com",
     config=Config(signature_version="s3v4")
 )
+
 dynamodb = boto3.resource("dynamodb")
 
 BUCKET_NAME = os.environ["BUCKET_NAME"]
