@@ -1,9 +1,11 @@
-
 # Node
 node_modules/
 dist/
+
+# Environment variables and secrets
 .env
 .env.*
+!.env.example
 **/.env
 
 # Python
@@ -26,3 +28,11 @@ Thumbs.db
 # Secrets and credentials
 *.pem
 *.key
+
+# Lambda deployment packages
+api_package/
+api_package_linux/
+*.zip
+
+# Local test files
+test.csv
