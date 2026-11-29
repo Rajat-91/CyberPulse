@@ -1,7 +1,7 @@
 
 import os
 import uuid
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from urllib.parse import quote
 
 import boto3
@@ -47,6 +47,8 @@ class UploadRequest(BaseModel):
 class AlertStatusRequest(BaseModel):
     status: str
 
+class UploadFailureRequest(BaseModel):
+    error: str = "S3 upload failed"
 
 def scan_all(table):
     items = []
@@ -60,6 +62,38 @@ def scan_all(table):
         items.extend(response.get("Items", []))
 
     return items
+
+def mark_upload_failed(upload_id, error):
+    try:
+        UPLOADS_TABLE.update_item(
+            Key={"upload_id": upload_id},
+            UpdateExpression="SET #status = :failed, #error = :error",
+            ConditionExpression="#status = :processing",
+            ExpressionAttributeNames={
+                "#status": "status",
+                "#error": "error"
+            },
+            ExpressionAttributeValues={
+                ":failed": "Failed",
+                ":processing": "Processing",
+                ":error": error[:500]
+            }
+        )
+
+        return "Failed"
+
+    except UPLOADS_TABLE.meta.client.exceptions.ConditionalCheckFailedException:
+        response = UPLOADS_TABLE.get_item(
+            Key={"upload_id": upload_id},
+            ConsistentRead=True
+        )
+
+        item = response.get("Item")
+
+        if not item:
+            raise HTTPException(status_code=404, detail="Upload not found")
+
+        return item.get("status", "Unknown")
 
 
 @app.get("/")
@@ -158,11 +192,59 @@ def upload_logs(request: UploadRequest):
             detail="Could not create the upload request"
         )
 
+@app.patch("/api/uploads/{upload_id}/failed")
+def fail_upload(upload_id: str, request: UploadFailureRequest):
+    status = mark_upload_failed(
+        upload_id,
+        request.error or "S3 upload failed"
+    )
+
+    return {
+        "success": True,
+        "upload_id": upload_id,
+        "status": status
+    }
 
 @app.get("/api/uploads")
 def get_uploads():
     try:
         uploads = scan_all(UPLOADS_TABLE)
+        current_time = datetime.now(timezone.utc)
+
+        for item in uploads:
+            if item.get("status") != "Processing":
+                continue
+
+            uploaded_at = item.get("uploaded_at", "")
+
+            try:
+                upload_time = datetime.fromisoformat(
+                    uploaded_at.replace("Z", "+00:00")
+                )
+
+                if upload_time.tzinfo is None:
+                    upload_time = upload_time.replace(
+                        tzinfo=timezone.utc
+                    )
+
+                if current_time - upload_time > timedelta(minutes=10):
+                    error_message = (
+                        "Upload timed out. The file was not processed "
+                        "within 10 minutes."
+                    )
+
+                    status = mark_upload_failed(
+                        item["upload_id"],
+                        error_message
+                    )
+
+                    item["status"] = status
+
+                    if status == "Failed":
+                        item["error"] = error_message
+
+            except (ValueError, TypeError):
+                continue
 
         uploads.sort(
             key=lambda item: item.get("uploaded_at", ""),
@@ -188,7 +270,8 @@ def get_uploads():
             ]
         }
 
-    except Exception:
+    except Exception as error:
+        print(f"GET /api/uploads ERROR: {repr(error)}")
         raise HTTPException(
             status_code=500,
             detail="Could not retrieve uploads"

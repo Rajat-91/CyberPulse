@@ -43,7 +43,10 @@ import {
 
 import "./App.css";
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL ||
+  "https://amyikgoduswf7c72hvlbq7tyfi0ouddm.lambda-url.ap-southeast-2.on.aws"
+).replace(/\/$/, "");
 
 const navItems = [
   { label: "Overview", icon: LayoutDashboard },
@@ -86,7 +89,7 @@ function Sidebar({ active, onNavigate }) {
           <span className="status-dot" />
           <div>
             <strong>Analysis workspace</strong>
-            <small>Database connected</small>
+            <small>AWS connected</small>
           </div>
         </div>
 
@@ -166,7 +169,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
   const [search, setSearch] = useState("");
 
   const totalLogs = uploads.reduce(
-    (total, upload) => total + upload.totalLogs,
+    (total, upload) => total + (upload.totalLogs || 0),
     0
   );
 
@@ -199,6 +202,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
   );
 
   const activityData = uploads
+    .filter((upload) => upload.status === "Analysis completed")
     .slice()
     .reverse()
     .map((upload) => ({
@@ -206,7 +210,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
         hour: "2-digit",
         minute: "2-digit"
       }),
-      events: upload.totalLogs
+      events: upload.totalLogs || 0
     }));
 
   const getPercentage = (count) =>
@@ -222,7 +226,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
         <div className="topbar-actions">
           <div className="environment">
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </div>
 
           <button className="icon-button" aria-label="Notifications">
@@ -261,7 +265,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
             value={totalLogs.toLocaleString()}
             icon={FileText}
             tone="cyan"
-            note="Across successful uploads"
+            note="Across completed uploads"
           />
 
           <MetricCard
@@ -282,10 +286,12 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
 
           <MetricCard
             title="Files analyzed"
-            value={uploads.length.toLocaleString()}
+            value={uploads.filter(
+              (upload) => upload.status === "Analysis completed"
+            ).length.toLocaleString()}
             icon={CheckCircle2}
             tone="green"
-            note="Successful uploads"
+            note="Completed uploads"
           />
         </section>
 
@@ -566,7 +572,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
             </span>
 
             <span className="demo-note">
-              Persistent database records
+              Persistent AWS records
             </span>
           </div>
         </section>
@@ -576,7 +582,7 @@ function Dashboard({ onNavigate, uploads, alerts, onUpdateStatus }) {
 
           <span>
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </span>
         </footer>
       </main>
@@ -658,36 +664,62 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
     setError("");
     setResult(null);
 
-    const formData = new FormData();
-    formData.append("file", currentFile);
-
     try {
+      // Step 1: Request a pre-signed S3 upload URL.
       const response = await fetch(`${API_BASE_URL}/api/upload`, {
         method: "POST",
-        body: formData
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          filename: currentFile.name
+        })
       });
 
-      let data;
-
-      try {
-        data = await response.json();
-      } catch {
-        throw new Error("The backend returned an invalid response.");
-      }
+      const data = await response.json().catch(() => ({}));
 
       if (!response.ok) {
-        throw new Error(data.detail || "File upload failed.");
+        throw new Error(
+          data.detail || "Unable to initialize file upload."
+        );
       }
 
-      setResult(data);
+      if (!data.upload_url) {
+        throw new Error("The backend did not return an upload URL.");
+      }
 
-      await onUploadComplete();
+      // Step 2: Upload the file directly to S3.
+      const contentType = currentFile.name.toLowerCase().endsWith(".csv")
+        ? "text/csv"
+        : "application/json";
+
+      const uploadResponse = await fetch(data.upload_url, {
+        method: "PUT",
+        headers: {
+          "Content-Type": contentType
+        },
+        body: currentFile
+      });
+
+      if (!uploadResponse.ok) {
+        throw new Error("File upload to AWS S3 failed.");
+      }
+
+      // Step 3: Show upload confirmation.
+      setResult({
+        filename: currentFile.name,
+        uploadId: data.upload_id,
+        status: "Processing"
+      });
 
       setSelectedFile(null);
+
+      // Step 4: Refresh saved uploads and alerts.
+      await onUploadComplete();
+
     } catch (error) {
       setError(
-        error.message ||
-        "Unable to connect to CyberPulse backend."
+        error.message || "Unable to connect to CyberPulse backend."
       );
     } finally {
       setIsProcessing(false);
@@ -704,7 +736,7 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
         <div className="topbar-actions">
           <div className="environment">
             <span className="status-dot" />
-            Backend connected locally
+            AWS connected
           </div>
 
           <button className="icon-button" aria-label="Notifications">
@@ -827,7 +859,7 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
             <div className="upload-actions">
               <div className="secure-note">
                 <ShieldCheck size={15} />
-                Files are sent to the CyberPulse backend for analysis.
+                Files are securely uploaded to AWS S3 for analysis.
               </div>
 
               <button
@@ -838,7 +870,7 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
                 {isProcessing ? (
                   <>
                     <LoaderCircle className="spin-icon" size={16} />
-                    Analyzing logs...
+                    Uploading logs...
                   </>
                 ) : (
                   <>
@@ -853,16 +885,16 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
               <div className="analysis-results">
                 <div className="analysis-heading">
                   <div>
-                    <div className="eyebrow">SCAN REPORT</div>
-                    <h2>Analysis Results</h2>
+                    <div className="eyebrow">UPLOAD CONFIRMATION</div>
+                    <h2>File uploaded successfully</h2>
                     <p>
-                      Analysis completed for {result.filename}
+                      {result.filename} has been uploaded to AWS S3.
                     </p>
                   </div>
 
                   <span className="analysis-completed">
                     <CheckCircle2 size={15} />
-                    Completed
+                    Uploaded
                   </span>
                 </div>
 
@@ -873,103 +905,33 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
                     </span>
 
                     <div>
-                      <p>Total Logs</p>
-                      <strong>{result.total_logs}</strong>
-                    </div>
-                  </div>
-
-                  <div className="analysis-stat">
-                    <span className="analysis-stat-icon red">
-                      <ShieldAlert size={18} />
-                    </span>
-
-                    <div>
-                      <p>Total Alerts</p>
-                      <strong>{result.total_alerts}</strong>
-                    </div>
-                  </div>
-
-                  <div className="analysis-stat">
-                    <span className="analysis-stat-icon orange">
-                      <AlertTriangle size={18} />
-                    </span>
-
-                    <div>
-                      <p>High Severity</p>
-                      <strong>{result.high_alerts}</strong>
+                      <p>File name</p>
+                      <strong>{result.filename}</strong>
                     </div>
                   </div>
 
                   <div className="analysis-stat">
                     <span className="analysis-stat-icon blue">
-                      <Activity size={18} />
+                      <Database size={18} />
                     </span>
 
                     <div>
-                      <p>Medium Severity</p>
-                      <strong>{result.medium_alerts}</strong>
+                      <p>Upload ID</p>
+                      <strong>{result.uploadId}</strong>
                     </div>
                   </div>
                 </div>
 
-                <div className="detected-section">
-                  <div className="detected-section-heading">
-                    <div>
-                      <h3>Detected Security Alerts</h3>
-                      <p>
-                        Suspicious activity identified in the uploaded logs
-                      </p>
-                    </div>
+                <div className="no-threats">
+                  <LoaderCircle size={23} className="spin-icon" />
 
-                    <span className="alert-count">
-                      {result.alerts.length} detected
-                    </span>
+                  <div>
+                    <strong>Security analysis is processing</strong>
+                    <p>
+                      AWS is analyzing your uploaded logs. Detected alerts
+                      will appear in Security Alerts after processing finishes.
+                    </p>
                   </div>
-
-                  {result.alerts.length === 0 ? (
-                    <div className="no-threats">
-                      <CheckCircle2 size={25} />
-
-                      <div>
-                        <strong>No suspicious activity detected</strong>
-                        <p>
-                          No security alerts were generated for this file.
-                        </p>
-                      </div>
-                    </div>
-                  ) : (
-                    <div className="detected-alert-list">
-                      {result.alerts.map((alert, index) => (
-                        <div className="detected-alert" key={alert.id || index}>
-                          <div className="detected-alert-number">
-                            {String(index + 1).padStart(2, "0")}
-                          </div>
-
-                          <div className="detected-alert-content">
-                            <div className="detected-alert-top">
-                              <h4>{alert.type}</h4>
-
-                              <span
-                                className={`analysis-severity ${alert.severity.toLowerCase()}`}
-                              >
-                                <span className="severity-indicator" />
-                                {alert.severity}
-                              </span>
-                            </div>
-
-                            <div className="detected-alert-details">
-                              <span className="detail-label">SOURCE IP</span>
-                              <code>{alert.source_ip}</code>
-                            </div>
-
-                            <p className="detected-alert-description">
-                              {alert.description}
-                            </p>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  )}
                 </div>
               </div>
             )}
@@ -1026,7 +988,7 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
           <div className="panel-heading">
             <div>
               <h2>Recent uploads</h2>
-              <p>Previously uploaded files stored in the database</p>
+              <p>Previously uploaded files stored in AWS</p>
             </div>
 
             <span className="upload-count">
@@ -1042,7 +1004,7 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
 
               <strong>No uploads yet</strong>
               <span>
-                Your successfully analyzed files will appear here.
+                Your uploaded files will appear here.
               </span>
             </div>
           ) : (
@@ -1068,7 +1030,11 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
 
                       <td>
                         <span className="upload-ready">
-                          <CheckCircle2 size={13} />
+                          {upload.status === "Analysis completed" ? (
+                            <CheckCircle2 size={13} />
+                          ) : (
+                            <LoaderCircle size={13} />
+                          )}
                           {upload.status}
                         </span>
                       </td>
@@ -1085,7 +1051,7 @@ function UploadLogs({ onNavigate, uploads, onUploadComplete }) {
 
           <span>
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </span>
         </footer>
       </main>
@@ -1154,7 +1120,7 @@ function SecurityAlerts({ alerts, onUpdateStatus }) {
         <div className="topbar-actions">
           <div className="environment">
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </div>
 
           <button className="icon-button" aria-label="Notifications">
@@ -1374,7 +1340,7 @@ function SecurityAlerts({ alerts, onUpdateStatus }) {
             </span>
 
             <span className="demo-note">
-              Persistent database records
+              Persistent AWS records
             </span>
           </div>
         </section>
@@ -1384,7 +1350,7 @@ function SecurityAlerts({ alerts, onUpdateStatus }) {
 
           <span>
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </span>
         </footer>
       </main>
@@ -1445,7 +1411,7 @@ function LogHistory({ uploads, onNavigate }) {
         <div className="topbar-actions">
           <div className="environment">
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </div>
 
           <button className="icon-button" aria-label="Notifications">
@@ -1482,7 +1448,7 @@ function LogHistory({ uploads, onNavigate }) {
             value={uploads.length.toLocaleString()}
             icon={FileText}
             tone="cyan"
-            note="Successfully analyzed files"
+            note="Uploaded files"
           />
 
           <MetricCard
@@ -1490,7 +1456,7 @@ function LogHistory({ uploads, onNavigate }) {
             value={totalLogs.toLocaleString()}
             icon={Database}
             tone="green"
-            note="Across all uploads"
+            note="Across all completed uploads"
           />
 
           <MetricCard
@@ -1515,7 +1481,7 @@ function LogHistory({ uploads, onNavigate }) {
             <div>
               <h2>Uploaded log files</h2>
               <p>
-                History of files stored in the database
+                History of files stored in AWS
               </p>
             </div>
 
@@ -1591,7 +1557,11 @@ function LogHistory({ uploads, onNavigate }) {
 
                     <td>
                       <span className="upload-ready">
-                        <CheckCircle2 size={13} />
+                        {upload.status === "Analysis completed" ? (
+                          <CheckCircle2 size={13} />
+                        ) : (
+                          <LoaderCircle size={13} />
+                        )}
                         {upload.status}
                       </span>
                     </td>
@@ -1617,7 +1587,7 @@ function LogHistory({ uploads, onNavigate }) {
             </span>
 
             <span className="demo-note">
-              Persistent database records
+              Persistent AWS records
             </span>
           </div>
         </section>
@@ -1630,8 +1600,8 @@ function LogHistory({ uploads, onNavigate }) {
           <h2>About log history</h2>
 
           <p>
-            Uploaded file records and their analysis statistics are stored
-            permanently in the CyberPulse PostgreSQL database.
+            Uploaded file records and analysis statistics are stored
+            in AWS DynamoDB.
           </p>
         </section>
 
@@ -1640,7 +1610,7 @@ function LogHistory({ uploads, onNavigate }) {
 
           <span>
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </span>
         </footer>
       </main>
@@ -1661,7 +1631,7 @@ function SimplePage({ title, description, icon: Icon, onNavigate }) {
         <div className="topbar-actions">
           <div className="environment">
             <span className="status-dot" />
-            Database connected
+            AWS connected
           </div>
 
           <div className="topbar-avatar">SA</div>
@@ -1715,25 +1685,28 @@ export default function App() {
       ]);
 
       if (!uploadsResponse.ok || !alertsResponse.ok) {
-        throw new Error("Failed to retrieve saved database records.");
+        throw new Error("Failed to retrieve saved AWS records.");
       }
 
       const uploadsData = await uploadsResponse.json();
       const alertsData = await alertsResponse.json();
 
-      const formattedUploads = uploadsData.uploads.map((upload) => ({
+      const formattedUploads = (uploadsData.uploads || []).map((upload) => ({
         id: upload.id,
         name: upload.filename,
         size: "—",
         format: upload.file_format,
         uploadedAt: new Date(upload.uploaded_at).toLocaleString(),
         createdAt: upload.uploaded_at,
-        status: "Analysis completed",
-        totalLogs: upload.total_logs,
-        totalAlerts: upload.total_alerts
+        status:
+          upload.status === "Completed"
+            ? "Analysis completed"
+            : upload.status || "Processing",
+        totalLogs: Number(upload.total_logs) || 0,
+        totalAlerts: Number(upload.total_alerts) || 0
       }));
 
-      const formattedAlerts = alertsData.alerts.map((alert) => ({
+      const formattedAlerts = (alertsData.alerts || []).map((alert) => ({
         id: alert.id,
         uploadId: alert.upload_id,
         type: alert.type,
@@ -1749,7 +1722,7 @@ export default function App() {
       setAlerts(formattedAlerts);
 
     } catch (error) {
-      console.error("Database loading error:", error);
+      console.error("AWS data loading error:", error);
     } finally {
       setIsLoading(false);
     }
