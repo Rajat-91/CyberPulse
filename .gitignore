@@ -36,3 +36,6 @@ api_package_linux/
 
 # Local test files
 test.csv
+
+# Frontend deployment archive
+cyberpulse-frontend.tar.gz
