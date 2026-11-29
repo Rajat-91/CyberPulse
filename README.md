@@ -1,138 +1,165 @@
 # CyberPulse
 ### See the Signals. Detect the Threats.
 
-CyberPulse is a cloud-based cybersecurity log analysis and threat monitoring system. It analyzes uploaded CSV and JSON security logs, identifies suspicious activities using predefined detection rules, and generates security alerts with severity levels.
+CyberPulse is a cloud-based cybersecurity log analysis and threat monitoring system. Users upload CSV or JSON security logs; the files are stored in Amazon S3, processed by an AWS Lambda worker, checked against predefined detection rules, and the resulting alerts are shown in a React dashboard.
+
+Detection is **rule-based**. The project does not include a trained machine-learning classifier.
 
 ## Features
 
-- Upload security logs in CSV and JSON formats.
-- Automatically store uploaded files in Amazon S3.
-- Parse and normalize log records.
-- Detect suspicious activities using rule-based detection.
-- Identify repeated failed login attempts and multiple account failures.
-- Generate security alerts with severity information.
-- Store upload records and alerts in Amazon DynamoDB.
-- Monitor uploads and alerts through an interactive React dashboard.
+- Upload CSV and JSON logs through a web dashboard (maximum 10 MB per file).
+- Direct browser-to-S3 upload using pre-signed URLs.
+- Automatic processing with an S3-triggered Lambda worker.
+- Log parsing and normalization (several common field names are accepted).
+- Four rule-based detections that generate alerts with severity levels.
+- Upload history and alerts stored in DynamoDB; alerts can be marked `Open` or `Resolved`.
 
-## Technology Stack
+## Architecture
+
+```mermaid
+flowchart LR
+    U[User / React dashboard on EC2] -->|1. POST /api/upload| A[API Lambda<br/>FastAPI + Mangum]
+    A -->|2. upload record + pre-signed URL| U
+    U -->|3. PUT file| S3[(Amazon S3<br/>uploads/)]
+    S3 -->|4. ObjectCreated event| W[Worker Lambda]
+    W -->|5. parse, normalize, detect| W
+    W -->|6. save uploads and alerts| D[(Amazon DynamoDB)]
+    A <-->|7. read uploads and alerts| D
+    U -->|8. GET /api/uploads, /api/alerts| A
+```
 
 | Layer | Technology |
 |---|---|
-| Frontend | React, Vite |
-| Backend | Python, FastAPI |
-| API Adapter | Mangum |
-| Cloud Platform | AWS |
-| Frontend Hosting | Amazon EC2 |
-| Object Storage | Amazon S3 |
-| Serverless Computing | AWS Lambda |
+| Frontend | React, Vite, Recharts (hosted on Amazon EC2) |
+| API | Python, FastAPI, Mangum (AWS Lambda + Function URL) |
+| Storage | Amazon S3 |
+| Processing | AWS Lambda (worker) |
 | Database | Amazon DynamoDB |
+| Region | `ap-southeast-2` (Sydney) |
 
-## AWS Architecture
+## Detection rules
 
-CyberPulse uses the following AWS services:
+| Rule | Severity | Triggers when |
+|---|---|---|
+| Repeated Failed Logins | High | 5 or more failed logins from one IP within 1 minute |
+| Multiple Account Failures | High | Failed logins from one IP against 3 or more different usernames |
+| Unusual Request Volume | Medium | 20 or more requests from one IP within 1 minute |
+| Unauthorized Access | High | An event with status `401`, `403`, `unauthorized`, `forbidden` or `denied` (one alert per event) |
 
-- **Amazon EC2:** Hosts the React frontend.
-- **AWS Lambda (API):** Runs the FastAPI backend through a Lambda Function URL.
-- **Amazon S3:** Stores uploaded CSV and JSON log files.
-- **AWS Lambda (Worker):** Processes uploaded files and runs the detection engine.
-- **Amazon DynamoDB:** Stores upload records and generated security alerts.
+Thresholds live in `worker/detection_rules.py`.
 
-### Processing Workflow
+## Supported log format
 
-1. The user uploads a log file through the React dashboard.
-2. The backend generates a pre-signed S3 upload URL.
-3. The frontend uploads the file directly to Amazon S3.
-4. An S3 object-created event triggers the processing Lambda.
-5. The worker parses and normalizes the log records.
-6. The detection engine applies predefined security rules.
-7. Upload information and generated alerts are saved in DynamoDB.
-8. The frontend retrieves and displays the results through the API.
+CSV with a header row, or JSON (a list of objects, or an object with a `logs` or `events` list). The normalizer recognizes these fields (first match wins):
 
-## Project Structure
+| Field | Accepted names |
+|---|---|
+| timestamp | `timestamp`, `time`, `date`, `@timestamp` |
+| source IP | `source_ip`, `src_ip`, `ip`, `client_ip`, `ip_address` |
+| username | `username`, `user`, `account`, `user_id` |
+| action | `action`, `event`, `event_type`, `activity` |
+| status | `status`, `result`, `outcome` |
+| endpoint | `endpoint`, `url`, `path`, `request` |
+
+Examples are in `sample_logs/`.
+
+## API
+
+Base URL: the API Lambda's Function URL.
+
+| Method | Path | Description |
+|---|---|---|
+| GET | `/` , `/api/health` | Service check |
+| POST | `/api/upload` | Body `{"filename": "x.csv"}`. Creates an upload record and returns a pre-signed S3 `upload_url` |
+| PATCH | `/api/uploads/{upload_id}/failed` | Marks a `Processing` upload as `Failed` (used when the S3 upload fails) |
+| GET | `/api/uploads` | Lists uploads. Uploads still `Processing` after 10 minutes are marked `Failed` |
+| GET | `/api/alerts` | Lists alerts, newest first |
+| PATCH | `/api/alerts/{alert_id}/status` | Body `{"status": "Open" or "Resolved"}` |
+
+## Project structure
 
 ```text
 CyberPulse/
-├── backend/
-├── frontend/
-├── worker/
-├── lambda_package/
-├── sample_logs/
-├── api_lambda.py
-├── lambda_function.py
-├── .gitignore
-└── README.md
+├── api_lambda.py          # API Lambda (FastAPI + Mangum)  -> handler: api_lambda.handler
+├── lambda_function.py     # Worker Lambda                  -> handler: lambda_function.lambda_handler
+├── worker/                # Parser, normalizer, detection rules, tests
+├── frontend/              # React + Vite dashboard
+├── sample_logs/           # Example CSV / JSON logs
+├── backend/               # Legacy local backend (PostgreSQL); not used by the AWS deployment
+├── requirements.txt       # Dependencies for the API Lambda
+└── build_lambda.sh        # Builds build/api.zip and build/worker.zip
 ```
 
-## Supported Log Formats
+## AWS deployment
 
-- CSV
-- JSON
+Replace the example names with your own. Region: `ap-southeast-2`.
 
-## Detection Capabilities
+1. **S3 bucket** (for example `cyberpulse-logs-rajat91-2026`). Keep public access blocked and add a CORS rule so the browser can upload with pre-signed URLs:
+   ```json
+   [{
+     "AllowedMethods": ["PUT"],
+     "AllowedOrigins": ["http://<your-frontend-address>"],
+     "AllowedHeaders": ["*"],
+     "MaxAgeSeconds": 3000
+   }]
+   ```
+2. **DynamoDB tables** (on-demand capacity): `CyberPulseUploads` with partition key `upload_id` (String) and `CyberPulseAlerts` with partition key `alert_id` (String).
+3. **Build the packages:** `./build_lambda.sh` (set `PY_VERSION` and `ARCH` to match your Lambda settings).
+4. **API Lambda** (`cyberpulse-api`): upload `build/api.zip`, handler `api_lambda.handler`. Create a **Function URL** with auth type `NONE`. Leave the Function URL's own CORS setting off, because FastAPI already sends the CORS headers.
+5. **Worker Lambda**: upload `build/worker.zip`, handler `lambda_function.lambda_handler`. Suggested settings: 256 MB memory, 60 s timeout.
+6. **S3 trigger:** on the bucket, add an event notification for `All object create events`, prefix `uploads/`, destination the worker Lambda.
+7. **Environment variables** (both functions): `UPLOADS_TABLE`, `ALERTS_TABLE`. API Lambda only: `BUCKET_NAME`.
+8. **IAM** (least privilege; both roles also need `AWSLambdaBasicExecutionRole` for logs):
 
-The implemented rule-based detection engine identifies suspicious patterns such as:
+   | Role | Allowed actions |
+   |---|---|
+   | API Lambda | `s3:PutObject` on `bucket/uploads/*`; `dynamodb:PutItem`, `GetItem`, `UpdateItem`, `Scan` on the uploads table; `dynamodb:Scan`, `UpdateItem` on the alerts table |
+   | Worker Lambda | `s3:GetObject` on `bucket/uploads/*`; `dynamodb:UpdateItem` on the uploads table; `dynamodb:PutItem` on the alerts table |
 
-- Repeated failed login attempts.
-- Multiple account failures.
-- Other suspicious activities covered by the configured detection rules.
+9. **Frontend:** in `frontend/`, copy `.env.example` to `.env`, set `VITE_API_URL` to the Function URL, then run `npm install` and `npm run build`. Serve `dist/` from EC2 (for example with Nginx). Use an Elastic IP so the address does not change when the instance restarts.
 
-Alerts are generated with severity information and stored for monitoring.
+## Local development
 
-## Cloud Deployment
-
-The application is deployed on AWS in the `ap-southeast-2` (Sydney) region.
-
-The deployed resources include:
-
-- Amazon EC2 for frontend hosting.
-- AWS Lambda for API and background processing.
-- Amazon S3 for uploaded log storage.
-- Amazon DynamoDB for upload and alert records.
-
-## Testing
-
-The application was tested with sample log files.
-
-| Test File | Log Records | Generated Alerts |
-|---|---:|---:|
-| detection_test.csv | 9 | 3 |
-| sample_logs.csv | 7 | 3 |
-
-The tests demonstrated successful log processing and generation of security alerts.
-
-## Repository Setup
-
-Clone the repository:
+Worker logic tests (no AWS needed):
 
 ```bash
-git clone https://github.com/Rajat-91/CyberPulse.git
-cd CyberPulse
+cd worker
+python test_engine.py
+python test_parser.py
 ```
 
-Install the backend and frontend dependencies using the dependency files included in their respective folders.
-
-For local development, start the FastAPI backend using the project's configured Uvicorn entry point, then start the frontend using:
+Frontend against a deployed API:
 
 ```bash
 cd frontend
+cp .env.example .env     # set VITE_API_URL
 npm install
-npm run dev
+npm run dev              # http://localhost:5173
 ```
 
-The frontend development server is typically available at:
+## Testing
 
-```text
-http://localhost:5173
-```
+| Test file | Log records | Alerts | Alert types |
+|---|---:|---:|---|
+| `detection_test.csv` | 9 | 3 | Repeated Failed Logins, Unauthorized Access, Multiple Account Failures (all High) |
+| `sample_logs/sample_logs.csv` | 7 | 3 | Repeated Failed Logins, Unauthorized Access x2 (all High) |
+| `sample_logs/all_rules_test.csv` / `.json` | 29 | 5 | All four rules: 4 High, 1 Medium |
 
-For AWS deployment, configure the required environment variables and IAM permissions for the API and worker Lambda functions. Do not commit AWS credentials or secret configuration files.
+These counts come from running the detection engine locally. For a live check, upload each file in the dashboard and compare the alerts.
 
-## Project Objective
+## Security notes
 
-CyberPulse demonstrates how cloud computing and automated log analysis can be combined to create a practical cybersecurity monitoring solution.
+- Never commit AWS credentials, `.env` files or secrets (they are listed in `.gitignore`).
+- Uploads use short-lived (5 minute) pre-signed URLs, so no AWS credentials reach the browser.
+- The API currently allows all CORS origins and has no authentication. Before any real use, restrict CORS to the frontend domain and add authentication.
 
-The project focuses on cloud-based storage, serverless log processing, rule-based threat detection, alert generation and centralized monitoring.
+## Limitations and future work
+
+- Handles uploaded files only; it is not continuous live monitoring.
+- Fixed rule thresholds; no machine-learning detection.
+- The API reads DynamoDB with `Scan`, which suits demo-scale data. Larger data would need queries with indexes.
+- Possible next steps: more rules and log formats, alert filtering and reports, authentication and access control.
 
 ---
 
-**CyberPulse – Cloud-Based Cybersecurity Log Analysis and Threat Monitoring System**
+**CyberPulse: Cloud-Based Cybersecurity Log Analysis and Threat Monitoring System**
