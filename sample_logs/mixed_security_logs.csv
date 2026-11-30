@@ -1,0 +1,1001 @@
+timestamp,source_ip,dest_ip,username,source,action,severity,message
+2026-11-28T08:00:49Z,192.168.1.19,10.0.0.20,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:01:32Z,192.168.1.29,10.0.0.12,janvi,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:01:54Z,192.168.1.11,10.0.0.9,root,auth-service,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T08:02:23Z,192.168.1.16,10.0.0.8,rajat,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T08:03:27Z,192.168.1.32,10.0.0.16,root,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:04:09Z,192.168.1.23,10.0.0.12,jaskaran,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T08:05:16Z,192.168.1.17,10.0.0.2,alice,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:05:47Z,192.168.1.17,10.0.0.17,alice,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:06:42Z,192.168.1.15,10.0.0.2,janvi,auth-service,ALLOW,INFO,API key validated
+2026-11-28T08:06:49Z,192.168.1.27,10.0.0.5,jaskaran,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:07:39Z,192.168.1.11,10.0.0.2,jaskaran,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:08:11Z,192.168.1.38,10.0.0.10,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T08:08:46Z,192.168.1.15,10.0.0.8,rajat,firewall,ALLOW,INFO,User session started
+2026-11-28T08:08:52Z,192.168.1.36,10.0.0.6,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:09:35Z,192.168.1.24,10.0.0.9,janvi,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:10:34Z,192.168.1.38,10.0.0.4,rajat,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:11:02Z,192.168.1.27,10.0.0.14,alice,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:12:00Z,192.168.1.30,10.0.0.9,rajat,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:12:45Z,192.168.1.17,10.0.0.3,alice,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:13:51Z,192.168.1.16,10.0.0.4,admin,auth-service,ALLOW,INFO,Config read
+2026-11-28T08:14:44Z,192.168.1.34,10.0.0.18,janvi,app-server,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:15:29Z,192.168.1.32,10.0.0.13,root,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T08:16:07Z,192.168.1.28,10.0.0.14,alice,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:16:36Z,192.168.1.24,10.0.0.9,admin,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:17:28Z,192.168.1.28,10.0.0.7,janvi,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:17:42Z,192.168.1.19,10.0.0.16,root,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:17:51Z,192.168.1.24,10.0.0.18,root,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T08:18:54Z,192.168.1.23,10.0.0.15,janvi,app-server,ALLOW,INFO,API key validated
+2026-11-28T08:19:46Z,192.168.1.10,10.0.0.7,admin,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T08:19:59Z,192.168.1.21,10.0.0.4,janvi,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:20:15Z,192.168.1.13,10.0.0.4,janvi,auth-service,ALLOW,INFO,API key validated
+2026-11-28T08:20:44Z,192.168.1.31,10.0.0.12,janvi,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:21:05Z,192.168.1.37,10.0.0.19,janvi,auth-service,ALLOW,INFO,API key validated
+2026-11-28T08:21:53Z,192.168.1.35,10.0.0.14,admin,auth-service,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T08:23:02Z,192.168.1.34,10.0.0.6,admin,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T08:23:32Z,192.168.1.25,10.0.0.9,root,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T08:23:46Z,192.168.1.20,10.0.0.8,admin,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:24:47Z,192.168.1.37,10.0.0.19,rajat,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:25:07Z,192.168.1.19,10.0.0.2,admin,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:26:04Z,192.168.1.23,10.0.0.14,alice,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:26:10Z,192.168.1.28,10.0.0.3,jaskaran,firewall,ALLOW,INFO,Config read
+2026-11-28T08:27:04Z,192.168.1.22,10.0.0.8,admin,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:28:08Z,192.168.1.13,10.0.0.12,root,app-server,ALLOW,INFO,User session started
+2026-11-28T08:28:33Z,192.168.1.13,10.0.0.19,jaskaran,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T08:29:00Z,192.168.1.16,10.0.0.4,admin,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:29:41Z,192.168.1.31,10.0.0.18,rajat,app-server,ALLOW,INFO,API key validated
+2026-11-28T08:30:51Z,192.168.1.10,10.0.0.7,janvi,app-server,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:31:09Z,192.168.1.14,10.0.0.19,admin,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:31:39Z,192.168.1.14,10.0.0.8,janvi,app-server,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:32:22Z,192.168.1.28,10.0.0.8,root,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:32:26Z,192.168.1.14,10.0.0.16,rajat,app-server,ALLOW,INFO,Config read
+2026-11-28T08:33:12Z,192.168.1.39,10.0.0.20,admin,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T08:33:21Z,192.168.1.33,10.0.0.4,janvi,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T08:34:03Z,192.168.1.22,10.0.0.7,admin,firewall,ALLOW,INFO,Config read
+2026-11-28T08:35:02Z,192.168.1.24,10.0.0.14,alice,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:35:11Z,192.168.1.17,10.0.0.7,janvi,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T08:35:42Z,192.168.1.39,10.0.0.17,admin,auth-service,ALLOW,INFO,User session started
+2026-11-28T08:35:59Z,192.168.1.26,10.0.0.12,admin,app-server,ALLOW,INFO,API key validated
+2026-11-28T08:36:29Z,192.168.1.26,10.0.0.3,admin,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T08:37:32Z,192.168.1.22,10.0.0.12,alice,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:37:40Z,192.168.1.10,10.0.0.10,rajat,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T08:38:43Z,192.168.1.25,10.0.0.16,rajat,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T08:39:43Z,192.168.1.14,10.0.0.17,janvi,firewall,ALLOW,INFO,User session started
+2026-11-28T08:39:59Z,192.168.1.15,10.0.0.11,rajat,app-server,ALLOW,INFO,User session started
+2026-11-28T08:40:04Z,192.168.1.31,10.0.0.10,jaskaran,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:40:35Z,192.168.1.32,10.0.0.3,alice,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T08:40:45Z,192.168.1.36,10.0.0.18,alice,auth-service,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T08:41:28Z,192.168.1.24,10.0.0.3,root,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:41:57Z,192.168.1.39,10.0.0.9,janvi,firewall,ALLOW,INFO,User session started
+2026-11-28T08:42:03Z,192.168.1.23,10.0.0.2,rajat,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T08:42:15Z,192.168.1.17,10.0.0.5,alice,firewall,ALLOW,INFO,User session started
+2026-11-28T08:43:12Z,192.168.1.26,10.0.0.5,janvi,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:43:42Z,192.168.1.39,10.0.0.19,admin,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:44:13Z,192.168.1.13,10.0.0.13,janvi,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:44:57Z,192.168.1.10,10.0.0.14,jaskaran,app-server,ALLOW,INFO,User session started
+2026-11-28T08:45:36Z,192.168.1.30,10.0.0.13,rajat,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:46:18Z,192.168.1.34,10.0.0.17,rajat,firewall,ALLOW,INFO,User session started
+2026-11-28T08:47:03Z,192.168.1.30,10.0.0.14,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:47:47Z,192.168.1.37,10.0.0.17,rajat,api-gateway,ALLOW,INFO,Config read
+2026-11-28T08:48:48Z,192.168.1.22,10.0.0.18,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:48:54Z,192.168.1.29,10.0.0.5,janvi,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T08:49:08Z,192.168.1.11,10.0.0.6,janvi,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:49:31Z,192.168.1.22,10.0.0.8,alice,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T08:50:31Z,192.168.1.33,10.0.0.12,jaskaran,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T08:50:40Z,192.168.1.26,10.0.0.15,alice,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:51:26Z,192.168.1.20,10.0.0.9,jaskaran,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T08:51:58Z,192.168.1.29,10.0.0.14,root,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T08:52:02Z,192.168.1.12,10.0.0.17,rajat,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T08:52:24Z,192.168.1.16,10.0.0.6,rajat,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:53:32Z,192.168.1.12,10.0.0.15,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:54:01Z,192.168.1.17,10.0.0.15,jaskaran,firewall,ALLOW,INFO,API key validated
+2026-11-28T08:55:02Z,192.168.1.30,10.0.0.8,janvi,app-server,ALLOW,INFO,API key validated
+2026-11-28T08:55:56Z,192.168.1.22,10.0.0.7,admin,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T08:56:55Z,192.168.1.34,10.0.0.6,admin,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T08:57:09Z,192.168.1.34,10.0.0.11,root,firewall,ALLOW,INFO,API key validated
+2026-11-28T08:58:01Z,192.168.1.24,10.0.0.11,admin,api-gateway,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T08:59:06Z,192.168.1.12,10.0.0.12,jaskaran,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T08:59:34Z,192.168.1.10,10.0.0.2,root,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T09:00:31Z,192.168.1.22,10.0.0.13,admin,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T09:00:44Z,192.168.1.23,10.0.0.3,rajat,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:01:43Z,192.168.1.18,10.0.0.13,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T09:01:54Z,192.168.1.30,10.0.0.14,admin,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:02:02Z,192.168.1.39,10.0.0.13,alice,auth-service,ALLOW,INFO,API key validated
+2026-11-28T09:03:04Z,192.168.1.31,10.0.0.6,janvi,firewall,ALLOW,INFO,User session started
+2026-11-28T09:03:22Z,192.168.1.34,10.0.0.4,alice,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T09:03:36Z,192.168.1.26,10.0.0.8,admin,firewall,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T09:04:18Z,192.168.1.26,10.0.0.19,alice,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T09:05:14Z,192.168.1.34,10.0.0.4,rajat,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T09:05:44Z,192.168.1.39,10.0.0.14,alice,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:06:50Z,192.168.1.10,10.0.0.5,rajat,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T09:07:30Z,192.168.1.33,10.0.0.15,jaskaran,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:07:51Z,192.168.1.16,10.0.0.17,jaskaran,auth-service,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T09:08:22Z,192.168.1.15,10.0.0.8,rajat,firewall,ALLOW,INFO,API key validated
+2026-11-28T09:09:18Z,192.168.1.24,10.0.0.5,alice,firewall,ALLOW,INFO,API key validated
+2026-11-28T09:09:32Z,192.168.1.22,10.0.0.5,janvi,auth-service,ALLOW,INFO,User session started
+2026-11-28T09:10:06Z,192.168.1.25,10.0.0.17,alice,auth-service,ALLOW,INFO,User session started
+2026-11-28T09:10:44Z,192.168.1.34,10.0.0.2,alice,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:11:54Z,192.168.1.35,10.0.0.2,admin,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T09:12:41Z,192.168.1.29,10.0.0.15,janvi,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T09:13:15Z,192.168.1.21,10.0.0.14,admin,auth-service,ALLOW,INFO,API key validated
+2026-11-28T09:13:31Z,192.168.1.10,10.0.0.16,alice,app-server,ALLOW,INFO,User session started
+2026-11-28T09:13:50Z,192.168.1.37,10.0.0.18,janvi,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:14:54Z,192.168.1.26,10.0.0.15,alice,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T09:15:39Z,192.168.1.10,10.0.0.13,rajat,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T09:16:45Z,192.168.1.22,10.0.0.4,janvi,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T09:17:01Z,192.168.1.33,10.0.0.14,janvi,firewall,ALLOW,INFO,Config read
+2026-11-28T09:18:09Z,192.168.1.11,10.0.0.6,admin,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T09:19:12Z,192.168.1.15,10.0.0.16,rajat,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:19:43Z,192.168.1.15,10.0.0.4,rajat,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:20:28Z,192.168.1.38,10.0.0.14,janvi,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T09:21:32Z,192.168.1.38,10.0.0.5,alice,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T09:22:18Z,192.168.1.37,10.0.0.9,root,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:23:10Z,192.168.1.30,10.0.0.19,admin,firewall,ALLOW,INFO,API key validated
+2026-11-28T09:23:28Z,192.168.1.19,10.0.0.4,rajat,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T09:23:56Z,192.168.1.33,10.0.0.5,root,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T09:24:48Z,192.168.1.28,10.0.0.2,janvi,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:25:46Z,192.168.1.20,10.0.0.13,alice,firewall,ALLOW,INFO,User session started
+2026-11-28T09:26:40Z,192.168.1.10,10.0.0.19,admin,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T09:27:12Z,192.168.1.25,10.0.0.16,jaskaran,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T09:27:20Z,192.168.1.29,10.0.0.12,janvi,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T09:28:25Z,192.168.1.30,10.0.0.8,admin,api-gateway,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T09:29:11Z,192.168.1.14,10.0.0.8,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:30:17Z,192.168.1.33,10.0.0.14,janvi,firewall,ALLOW,INFO,Config read
+2026-11-28T09:31:11Z,192.168.1.20,10.0.0.15,alice,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:32:05Z,192.168.1.12,10.0.0.18,alice,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T09:32:33Z,192.168.1.32,10.0.0.19,admin,auth-service,ALLOW,INFO,API key validated
+2026-11-28T09:32:43Z,192.168.1.37,10.0.0.11,admin,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:33:48Z,192.168.1.19,10.0.0.6,jaskaran,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T09:33:53Z,192.168.1.21,10.0.0.20,rajat,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T09:34:18Z,192.168.1.39,10.0.0.3,rajat,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T09:34:28Z,192.168.1.13,10.0.0.18,alice,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T09:35:23Z,192.168.1.17,10.0.0.3,rajat,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T09:36:05Z,192.168.1.32,10.0.0.7,alice,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:36:57Z,192.168.1.18,10.0.0.16,janvi,auth-service,ALLOW,INFO,User session started
+2026-11-28T09:37:11Z,192.168.1.13,10.0.0.17,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T09:38:16Z,192.168.1.18,10.0.0.5,root,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T09:39:15Z,192.168.1.19,10.0.0.20,jaskaran,auth-service,ALLOW,INFO,User session started
+2026-11-28T09:39:42Z,192.168.1.22,10.0.0.2,admin,app-server,ALLOW,INFO,Config read
+2026-11-28T09:40:01Z,192.168.1.34,10.0.0.8,alice,auth-service,ALLOW,INFO,Config read
+2026-11-28T09:40:28Z,192.168.1.10,10.0.0.19,admin,api-gateway,ALLOW,INFO,User session started
+2026-11-28T09:40:48Z,192.168.1.28,10.0.0.8,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T09:41:24Z,192.168.1.37,10.0.0.3,rajat,auth-service,ALLOW,INFO,API key validated
+2026-11-28T09:41:49Z,192.168.1.23,10.0.0.2,jaskaran,api-gateway,ALLOW,INFO,Config read
+2026-11-28T09:42:30Z,192.168.1.31,10.0.0.19,admin,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T09:43:14Z,192.168.1.26,10.0.0.13,root,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T09:43:23Z,192.168.1.17,10.0.0.3,jaskaran,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:43:44Z,192.168.1.29,10.0.0.19,jaskaran,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:44:42Z,192.168.1.12,10.0.0.19,janvi,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T09:45:06Z,192.168.1.22,10.0.0.16,rajat,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T09:45:28Z,192.168.1.27,10.0.0.8,rajat,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T09:46:19Z,192.168.1.28,10.0.0.18,root,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T09:47:03Z,192.168.1.35,10.0.0.15,admin,auth-service,ALLOW,INFO,User session started
+2026-11-28T09:47:41Z,192.168.1.13,10.0.0.19,rajat,app-server,ALLOW,INFO,API key validated
+2026-11-28T09:47:56Z,192.168.1.21,10.0.0.12,janvi,firewall,ALLOW,INFO,API key validated
+2026-11-28T09:48:01Z,192.168.1.13,10.0.0.14,jaskaran,app-server,ALLOW,INFO,User session started
+2026-11-28T09:48:27Z,192.168.1.26,10.0.0.11,root,app-server,ALLOW,INFO,Config read
+2026-11-28T09:49:15Z,192.168.1.32,10.0.0.20,janvi,api-gateway,ALLOW,INFO,User session started
+2026-11-28T09:49:40Z,192.168.1.20,10.0.0.14,jaskaran,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T09:50:00Z,192.168.1.18,10.0.0.2,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:50:52Z,192.168.1.28,10.0.0.10,rajat,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T09:51:49Z,192.168.1.32,10.0.0.16,jaskaran,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:52:57Z,192.168.1.19,10.0.0.10,admin,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T09:53:12Z,192.168.1.19,10.0.0.15,janvi,auth-service,ALLOW,INFO,User session started
+2026-11-28T09:53:46Z,192.168.1.12,10.0.0.7,root,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T09:54:26Z,192.168.1.27,10.0.0.17,rajat,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:55:33Z,192.168.1.26,10.0.0.19,alice,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T09:56:01Z,192.168.1.39,10.0.0.2,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T09:56:10Z,192.168.1.29,10.0.0.16,jaskaran,firewall,ALLOW,INFO,User session started
+2026-11-28T09:57:00Z,192.168.1.36,10.0.0.6,root,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:58:07Z,192.168.1.22,10.0.0.7,janvi,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T09:58:42Z,192.168.1.36,10.0.0.19,rajat,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T09:59:23Z,192.168.1.18,10.0.0.8,rajat,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:00:32Z,192.168.1.36,10.0.0.3,admin,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:00:36Z,192.168.1.29,10.0.0.16,janvi,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:00:40Z,192.168.1.21,10.0.0.7,admin,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:01:39Z,192.168.1.25,10.0.0.8,rajat,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T10:02:45Z,192.168.1.10,10.0.0.6,alice,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:03:39Z,192.168.1.21,10.0.0.11,janvi,app-server,ALLOW,INFO,Config read
+2026-11-28T10:04:17Z,192.168.1.13,10.0.0.16,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:05:06Z,192.168.1.33,10.0.0.15,rajat,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:05:34Z,192.168.1.19,10.0.0.3,jaskaran,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T10:06:20Z,192.168.1.38,10.0.0.3,jaskaran,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T10:06:58Z,192.168.1.13,10.0.0.15,admin,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:07:53Z,192.168.1.26,10.0.0.14,jaskaran,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:08:13Z,192.168.1.14,10.0.0.13,root,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:09:00Z,192.168.1.23,10.0.0.2,admin,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:10:06Z,192.168.1.12,10.0.0.15,jaskaran,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:10:45Z,192.168.1.34,10.0.0.5,janvi,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:11:49Z,192.168.1.32,10.0.0.5,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T10:12:12Z,192.168.1.17,10.0.0.5,jaskaran,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:12:40Z,192.168.1.39,10.0.0.6,admin,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:12:50Z,192.168.1.22,10.0.0.15,root,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:13:37Z,192.168.1.23,10.0.0.17,rajat,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:13:55Z,192.168.1.18,10.0.0.13,janvi,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:14:39Z,192.168.1.38,10.0.0.3,jaskaran,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:15:24Z,192.168.1.16,10.0.0.11,admin,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:15:51Z,192.168.1.18,10.0.0.17,janvi,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:16:07Z,192.168.1.31,10.0.0.2,alice,firewall,ALLOW,INFO,API key validated
+2026-11-28T10:16:57Z,192.168.1.33,10.0.0.20,root,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T10:17:36Z,192.168.1.16,10.0.0.20,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:17:55Z,192.168.1.11,10.0.0.20,alice,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T10:18:56Z,192.168.1.39,10.0.0.5,rajat,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T10:20:00Z,192.168.1.34,10.0.0.8,root,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:20:28Z,192.168.1.23,10.0.0.19,alice,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T10:21:29Z,192.168.1.30,10.0.0.5,admin,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:22:37Z,192.168.1.35,10.0.0.2,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T10:22:46Z,192.168.1.28,10.0.0.3,alice,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:23:55Z,192.168.1.12,10.0.0.7,admin,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:24:33Z,192.168.1.16,10.0.0.7,rajat,firewall,ALLOW,INFO,Config read
+2026-11-28T10:24:38Z,192.168.1.38,10.0.0.18,admin,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:25:19Z,192.168.1.32,10.0.0.10,root,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:25:28Z,192.168.1.27,10.0.0.9,janvi,auth-service,ALLOW,INFO,API key validated
+2026-11-28T10:25:49Z,192.168.1.18,10.0.0.3,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T10:26:07Z,192.168.1.10,10.0.0.13,alice,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:26:44Z,192.168.1.33,10.0.0.6,admin,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:26:49Z,192.168.1.36,10.0.0.13,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T10:26:55Z,192.168.1.27,10.0.0.20,rajat,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T10:27:25Z,192.168.1.36,10.0.0.16,jaskaran,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:28:19Z,192.168.1.14,10.0.0.16,jaskaran,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:29:24Z,192.168.1.12,10.0.0.17,jaskaran,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:29:52Z,192.168.1.28,10.0.0.17,alice,firewall,ALLOW,INFO,User session started
+2026-11-28T10:30:00Z,77.91.68.14,10.0.0.5,svc_backup,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:04Z,77.91.68.14,10.0.0.5,janvi,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:06Z,77.91.68.14,10.0.0.5,guest,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:12Z,77.91.68.14,10.0.0.5,carol,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:15Z,77.91.68.14,10.0.0.5,admin,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:16Z,77.91.68.14,10.0.0.5,jaskaran,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:20Z,77.91.68.14,10.0.0.5,svc_backup,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:24Z,77.91.68.14,10.0.0.5,guest,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:30Z,77.91.68.14,10.0.0.5,guest,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:35Z,192.168.1.15,10.0.0.7,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:30:35Z,77.91.68.14,10.0.0.5,guest,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:36Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:40Z,77.91.68.14,10.0.0.5,test,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:48Z,192.168.1.23,10.0.0.9,admin,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T10:30:48Z,77.91.68.14,10.0.0.5,janvi,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:52Z,77.91.68.14,10.0.0.5,eve,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:54Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:55Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:30:56Z,77.91.68.14,10.0.0.5,eve,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:00Z,77.91.68.14,10.0.0.5,test,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:02Z,77.91.68.14,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:03Z,77.91.68.14,10.0.0.5,eve,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:08Z,77.91.68.14,10.0.0.5,rajat,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:09Z,192.168.1.33,10.0.0.2,root,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:31:15Z,192.168.1.13,10.0.0.2,alice,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:31:15Z,77.91.68.14,10.0.0.5,janvi,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:16Z,77.91.68.14,10.0.0.5,test,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:20Z,77.91.68.14,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:24Z,77.91.68.14,10.0.0.5,rajat,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:24Z,77.91.68.14,10.0.0.5,svc_backup,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:26Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:27Z,77.91.68.14,10.0.0.5,eve,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:28Z,77.91.68.14,10.0.0.5,carol,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:29Z,192.168.1.18,10.0.0.6,alice,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:31:34Z,77.91.68.14,10.0.0.5,svc_backup,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:36Z,77.91.68.14,10.0.0.5,janvi,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:40Z,77.91.68.14,10.0.0.5,deploy,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:42Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:44Z,77.91.68.14,10.0.0.5,deploy,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:45Z,77.91.68.14,10.0.0.5,eve,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:46Z,77.91.68.14,10.0.0.5,bob,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:48Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:50Z,77.91.68.14,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:52Z,77.91.68.14,10.0.0.5,guest,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:54Z,77.91.68.14,10.0.0.5,carol,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:55Z,77.91.68.14,10.0.0.5,svc_backup,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:31:57Z,77.91.68.14,10.0.0.5,deploy,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:00Z,77.91.68.14,10.0.0.5,janvi,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:08Z,77.91.68.14,10.0.0.5,test,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:12Z,77.91.68.14,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:15Z,77.91.68.14,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:15Z,77.91.68.14,10.0.0.5,admin,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:16Z,192.168.1.37,10.0.0.4,jaskaran,firewall,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T10:32:18Z,77.91.68.14,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:24Z,77.91.68.14,10.0.0.5,dave,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:24Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:28Z,77.91.68.14,10.0.0.5,bob,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:33Z,77.91.68.14,10.0.0.5,test,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:36Z,77.91.68.14,10.0.0.5,alice,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:45Z,77.91.68.14,10.0.0.5,carol,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:32:54Z,77.91.68.14,10.0.0.5,admin,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:33:10Z,77.91.68.14,10.0.0.5,svc_backup,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:33:16Z,192.168.1.36,10.0.0.7,janvi,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:33:20Z,77.91.68.14,10.0.0.5,janvi,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:33:25Z,77.91.68.14,10.0.0.5,bob,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:33:51Z,192.168.1.11,10.0.0.19,alice,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:33:56Z,77.91.68.14,10.0.0.5,guest,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:34:00Z,192.168.1.13,10.0.0.19,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:34:04Z,192.168.1.39,10.0.0.9,rajat,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:34:05Z,77.91.68.14,10.0.0.5,carol,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T10:34:26Z,192.168.1.21,10.0.0.11,jaskaran,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:34:51Z,192.168.1.13,10.0.0.9,rajat,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:35:37Z,192.168.1.13,10.0.0.13,rajat,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:36:35Z,192.168.1.26,10.0.0.12,root,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:37:17Z,192.168.1.29,10.0.0.11,janvi,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:38:08Z,192.168.1.39,10.0.0.10,alice,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:38:30Z,192.168.1.20,10.0.0.6,admin,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T10:38:48Z,192.168.1.28,10.0.0.15,alice,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:39:33Z,192.168.1.14,10.0.0.7,admin,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:40:31Z,192.168.1.25,10.0.0.15,root,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T10:41:06Z,192.168.1.22,10.0.0.15,root,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T10:41:39Z,192.168.1.22,10.0.0.4,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T10:41:54Z,192.168.1.17,10.0.0.13,rajat,firewall,ALLOW,INFO,API key validated
+2026-11-28T10:42:58Z,192.168.1.14,10.0.0.5,rajat,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:43:39Z,192.168.1.24,10.0.0.6,root,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:44:11Z,192.168.1.11,10.0.0.6,rajat,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T10:44:18Z,192.168.1.32,10.0.0.15,janvi,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T10:44:31Z,192.168.1.25,10.0.0.7,rajat,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:44:45Z,192.168.1.17,10.0.0.4,rajat,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:45:49Z,192.168.1.33,10.0.0.6,alice,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:46:36Z,192.168.1.24,10.0.0.2,janvi,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:46:44Z,192.168.1.29,10.0.0.7,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:47:42Z,192.168.1.31,10.0.0.16,root,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T10:48:15Z,192.168.1.23,10.0.0.7,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:48:46Z,192.168.1.22,10.0.0.3,jaskaran,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T10:48:59Z,192.168.1.36,10.0.0.16,admin,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T10:49:24Z,192.168.1.11,10.0.0.13,alice,app-server,ALLOW,INFO,API key validated
+2026-11-28T10:49:41Z,192.168.1.13,10.0.0.4,janvi,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:50:21Z,192.168.1.15,10.0.0.19,rajat,auth-service,ALLOW,INFO,Config read
+2026-11-28T10:50:26Z,192.168.1.34,10.0.0.11,jaskaran,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:51:04Z,192.168.1.12,10.0.0.20,root,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T10:51:14Z,192.168.1.20,10.0.0.4,janvi,auth-service,ALLOW,INFO,API key validated
+2026-11-28T10:52:08Z,192.168.1.26,10.0.0.8,janvi,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:52:24Z,192.168.1.20,10.0.0.15,alice,auth-service,ALLOW,INFO,User session started
+2026-11-28T10:53:16Z,192.168.1.25,10.0.0.20,rajat,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:54:19Z,192.168.1.12,10.0.0.4,alice,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T10:54:41Z,192.168.1.34,10.0.0.7,root,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T10:55:28Z,192.168.1.19,10.0.0.13,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T10:56:21Z,192.168.1.17,10.0.0.8,root,auth-service,ALLOW,INFO,Config read
+2026-11-28T10:57:28Z,192.168.1.13,10.0.0.2,jaskaran,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T10:57:44Z,192.168.1.24,10.0.0.12,jaskaran,api-gateway,ALLOW,INFO,User session started
+2026-11-28T10:58:23Z,192.168.1.28,10.0.0.13,janvi,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T10:59:25Z,192.168.1.18,10.0.0.17,janvi,app-server,ALLOW,INFO,User session started
+2026-11-28T11:00:31Z,192.168.1.11,10.0.0.13,janvi,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T11:00:51Z,192.168.1.24,10.0.0.13,root,api-gateway,ALLOW,INFO,User session started
+2026-11-28T11:01:47Z,192.168.1.26,10.0.0.16,janvi,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T11:02:22Z,192.168.1.32,10.0.0.19,rajat,firewall,ALLOW,INFO,API key validated
+2026-11-28T11:03:14Z,192.168.1.15,10.0.0.20,admin,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:04:17Z,192.168.1.31,10.0.0.4,janvi,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:05:20Z,192.168.1.13,10.0.0.4,jaskaran,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T11:05:49Z,192.168.1.22,10.0.0.12,rajat,api-gateway,ALLOW,INFO,Config read
+2026-11-28T11:06:55Z,192.168.1.16,10.0.0.17,rajat,api-gateway,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T11:07:18Z,192.168.1.25,10.0.0.6,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T11:07:26Z,192.168.1.29,10.0.0.14,rajat,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T11:07:57Z,192.168.1.11,10.0.0.8,rajat,app-server,ALLOW,INFO,API key validated
+2026-11-28T11:08:23Z,192.168.1.12,10.0.0.6,rajat,api-gateway,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T11:09:05Z,192.168.1.37,10.0.0.16,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:09:15Z,192.168.1.12,10.0.0.15,janvi,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:10:03Z,192.168.1.23,10.0.0.17,admin,firewall,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T11:10:56Z,192.168.1.36,10.0.0.2,root,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T11:11:18Z,192.168.1.20,10.0.0.12,rajat,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:12:25Z,192.168.1.37,10.0.0.12,rajat,app-server,ALLOW,INFO,Config read
+2026-11-28T11:12:29Z,192.168.1.24,10.0.0.6,alice,app-server,ALLOW,INFO,User session started
+2026-11-28T11:13:00Z,192.168.1.33,10.0.0.8,admin,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:13:48Z,192.168.1.16,10.0.0.8,alice,auth-service,ALLOW,INFO,API key validated
+2026-11-28T11:13:54Z,192.168.1.19,10.0.0.11,root,auth-service,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:14:56Z,192.168.1.23,10.0.0.15,janvi,api-gateway,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T11:15:42Z,192.168.1.13,10.0.0.7,admin,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:16:06Z,192.168.1.27,10.0.0.15,admin,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:16:46Z,192.168.1.32,10.0.0.5,rajat,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T11:16:52Z,192.168.1.29,10.0.0.15,rajat,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T11:17:52Z,192.168.1.26,10.0.0.20,rajat,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:18:24Z,192.168.1.34,10.0.0.16,root,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:19:28Z,192.168.1.13,10.0.0.13,admin,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T11:20:19Z,192.168.1.35,10.0.0.9,root,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T11:20:56Z,192.168.1.19,10.0.0.15,alice,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:21:04Z,192.168.1.10,10.0.0.2,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T11:21:29Z,192.168.1.28,10.0.0.15,jaskaran,app-server,ALLOW,INFO,Config read
+2026-11-28T11:22:23Z,192.168.1.36,10.0.0.3,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T11:23:16Z,192.168.1.33,10.0.0.7,admin,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:23:49Z,192.168.1.13,10.0.0.6,root,auth-service,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:24:26Z,192.168.1.36,10.0.0.19,jaskaran,api-gateway,ALLOW,INFO,User session started
+2026-11-28T11:24:41Z,192.168.1.10,10.0.0.15,rajat,firewall,ALLOW,INFO,Config read
+2026-11-28T11:24:55Z,192.168.1.28,10.0.0.14,rajat,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:25:44Z,192.168.1.15,10.0.0.9,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:26:19Z,192.168.1.33,10.0.0.14,janvi,auth-service,ALLOW,INFO,User session started
+2026-11-28T11:26:41Z,192.168.1.30,10.0.0.2,alice,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:27:00Z,192.168.1.13,10.0.0.6,janvi,api-gateway,ALLOW,INFO,User session started
+2026-11-28T11:27:13Z,192.168.1.25,10.0.0.13,jaskaran,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:27:19Z,192.168.1.23,10.0.0.4,admin,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T11:28:16Z,192.168.1.22,10.0.0.12,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:28:58Z,192.168.1.10,10.0.0.7,alice,auth-service,ALLOW,INFO,API key validated
+2026-11-28T11:29:46Z,192.168.1.25,10.0.0.19,rajat,firewall,ALLOW,INFO,User session started
+2026-11-28T11:30:14Z,192.168.1.29,10.0.0.2,root,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:31:04Z,192.168.1.13,10.0.0.8,rajat,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:31:18Z,192.168.1.33,10.0.0.6,janvi,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:31:33Z,192.168.1.21,10.0.0.19,alice,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:32:40Z,192.168.1.23,10.0.0.18,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:33:09Z,192.168.1.31,10.0.0.10,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:33:39Z,192.168.1.33,10.0.0.17,admin,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T11:34:17Z,192.168.1.36,10.0.0.12,root,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T11:34:46Z,192.168.1.28,10.0.0.13,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:34:54Z,192.168.1.26,10.0.0.10,root,app-server,ALLOW,INFO,Config read
+2026-11-28T11:35:43Z,192.168.1.22,10.0.0.2,rajat,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:36:10Z,192.168.1.21,10.0.0.9,rajat,firewall,ALLOW,INFO,API key validated
+2026-11-28T11:36:32Z,192.168.1.34,10.0.0.12,rajat,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T11:36:37Z,192.168.1.32,10.0.0.12,jaskaran,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:36:49Z,192.168.1.22,10.0.0.11,root,firewall,ALLOW,INFO,User session started
+2026-11-28T11:37:28Z,192.168.1.32,10.0.0.4,root,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T11:38:12Z,192.168.1.16,10.0.0.8,rajat,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T11:38:51Z,192.168.1.23,10.0.0.5,rajat,app-server,ALLOW,INFO,Config read
+2026-11-28T11:39:36Z,192.168.1.28,10.0.0.14,jaskaran,auth-service,ALLOW,INFO,User session started
+2026-11-28T11:39:40Z,192.168.1.39,10.0.0.16,janvi,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T11:39:49Z,192.168.1.20,10.0.0.2,rajat,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:40:31Z,192.168.1.18,10.0.0.12,janvi,app-server,ALLOW,INFO,Config read
+2026-11-28T11:41:15Z,192.168.1.25,10.0.0.3,admin,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T11:41:34Z,192.168.1.36,10.0.0.13,root,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:41:44Z,192.168.1.36,10.0.0.2,jaskaran,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T11:42:43Z,192.168.1.17,10.0.0.7,rajat,firewall,ALLOW,INFO,Config read
+2026-11-28T11:42:47Z,192.168.1.39,10.0.0.3,janvi,auth-service,ALLOW,INFO,User session started
+2026-11-28T11:43:29Z,192.168.1.12,10.0.0.10,janvi,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T11:43:54Z,192.168.1.39,10.0.0.6,root,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:44:38Z,192.168.1.37,10.0.0.6,root,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T11:44:57Z,192.168.1.26,10.0.0.18,jaskaran,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T11:45:42Z,192.168.1.34,10.0.0.17,jaskaran,auth-service,ALLOW,INFO,API key validated
+2026-11-28T11:45:56Z,192.168.1.21,10.0.0.19,jaskaran,firewall,ALLOW,INFO,User session started
+2026-11-28T11:47:03Z,192.168.1.11,10.0.0.8,rajat,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T11:47:31Z,192.168.1.25,10.0.0.5,janvi,firewall,ALLOW,INFO,API key validated
+2026-11-28T11:48:33Z,192.168.1.30,10.0.0.6,root,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:49:23Z,192.168.1.22,10.0.0.16,root,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:49:35Z,192.168.1.18,10.0.0.15,jaskaran,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:50:38Z,192.168.1.38,10.0.0.5,alice,auth-service,ALLOW,INFO,User session started
+2026-11-28T11:51:40Z,192.168.1.15,10.0.0.10,rajat,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T11:52:17Z,192.168.1.13,10.0.0.19,rajat,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:52:40Z,192.168.1.22,10.0.0.18,admin,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:53:18Z,192.168.1.21,10.0.0.5,rajat,app-server,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T11:53:20Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:20Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:20Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:21Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:21Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:21Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:22Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:22Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:22Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:23Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:23Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:23Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:24Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:24Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:24Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:25Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:25Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:25Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:26Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:26Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:26Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:27Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:27Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:27Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:28Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:28Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:28Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:29Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:29Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:29Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:30Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:30Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:30Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:31Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:31Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:31Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:32Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:32Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:32Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:33Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:33Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:33Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:34Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:34Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:34Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:35Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:35Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:35Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:36Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:36Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:36Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:37Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:37Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:37Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:38Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:38Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:38Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:39Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:39Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:39Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:40Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:40Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:40Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:41Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:41Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:41Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:42Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:42Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:42Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:43Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:43Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:43Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:44Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:44Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:44Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:45Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:45Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:45Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:46Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:46Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:46Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:47Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:47Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:47Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:48Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:48Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:48Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:49Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:49Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:49Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:50Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:50Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:50Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:51Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:51Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:51Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:52Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:52Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:52Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:53Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:53Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:53Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:54Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:54Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:54Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:55Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:55Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:55Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:56Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:56Z,203.0.113.99,10.0.0.8,anonymous,api-gateway,ALLOW,WARNING,Excessive request rate
+2026-11-28T11:53:59Z,192.168.1.16,10.0.0.14,jaskaran,api-gateway,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T11:54:58Z,192.168.1.13,10.0.0.3,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:55:16Z,192.168.1.11,10.0.0.3,root,api-gateway,ALLOW,INFO,User session started
+2026-11-28T11:55:32Z,192.168.1.18,10.0.0.9,root,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T11:55:48Z,192.168.1.17,10.0.0.10,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:56:36Z,192.168.1.30,10.0.0.11,alice,api-gateway,ALLOW,INFO,User session started
+2026-11-28T11:57:03Z,192.168.1.26,10.0.0.17,alice,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:57:47Z,192.168.1.31,10.0.0.4,jaskaran,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:58:09Z,192.168.1.10,10.0.0.17,admin,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T11:58:46Z,192.168.1.38,10.0.0.4,jaskaran,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T11:58:50Z,192.168.1.25,10.0.0.9,admin,auth-service,ALLOW,INFO,User session started
+2026-11-28T11:59:31Z,192.168.1.36,10.0.0.9,root,firewall,ALLOW,INFO,User session started
+2026-11-28T11:59:47Z,192.168.1.19,10.0.0.12,admin,app-server,ALLOW,INFO,Config read
+2026-11-28T12:00:23Z,192.168.1.31,10.0.0.17,janvi,api-gateway,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T12:01:12Z,192.168.1.19,10.0.0.12,root,app-server,ALLOW,INFO,API key validated
+2026-11-28T12:02:22Z,192.168.1.33,10.0.0.2,jaskaran,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T12:02:44Z,192.168.1.21,10.0.0.17,rajat,firewall,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T12:03:14Z,192.168.1.33,10.0.0.4,jaskaran,app-server,ALLOW,INFO,API key validated
+2026-11-28T12:04:15Z,192.168.1.38,10.0.0.18,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T12:05:09Z,192.168.1.28,10.0.0.15,janvi,api-gateway,ALLOW,INFO,User session started
+2026-11-28T12:06:19Z,192.168.1.32,10.0.0.12,root,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:07:07Z,192.168.1.19,10.0.0.5,rajat,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:07:30Z,192.168.1.26,10.0.0.11,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:08:10Z,192.168.1.12,10.0.0.11,rajat,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:08:50Z,192.168.1.36,10.0.0.20,rajat,auth-service,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T12:08:54Z,192.168.1.23,10.0.0.13,alice,auth-service,ALLOW,INFO,API key validated
+2026-11-28T12:09:15Z,192.168.1.21,10.0.0.11,root,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T12:09:53Z,192.168.1.14,10.0.0.8,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:10:01Z,192.168.1.25,10.0.0.13,jaskaran,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:10:17Z,192.168.1.38,10.0.0.10,janvi,api-gateway,ALLOW,INFO,Config read
+2026-11-28T12:11:16Z,192.168.1.31,10.0.0.12,root,firewall,ALLOW,INFO,API key validated
+2026-11-28T12:11:37Z,192.168.1.23,10.0.0.19,jaskaran,api-gateway,ALLOW,INFO,User session started
+2026-11-28T12:12:19Z,192.168.1.28,10.0.0.16,root,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:12:35Z,192.168.1.14,10.0.0.18,admin,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:13:24Z,192.168.1.23,10.0.0.16,admin,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T12:13:31Z,192.168.1.34,10.0.0.15,rajat,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:14:40Z,192.168.1.21,10.0.0.6,root,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:15:00Z,192.168.1.22,10.0.0.2,admin,app-server,ALLOW,INFO,User session started
+2026-11-28T12:15:11Z,192.168.1.18,10.0.0.5,janvi,auth-service,ALLOW,INFO,Config read
+2026-11-28T12:16:16Z,192.168.1.32,10.0.0.12,rajat,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T12:16:46Z,192.168.1.26,10.0.0.6,root,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:17:09Z,192.168.1.19,10.0.0.11,alice,auth-service,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T12:17:38Z,192.168.1.13,10.0.0.4,rajat,firewall,ALLOW,INFO,Config read
+2026-11-28T12:17:54Z,192.168.1.17,10.0.0.8,rajat,app-server,ALLOW,INFO,Config read
+2026-11-28T12:18:54Z,192.168.1.22,10.0.0.3,rajat,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:19:21Z,192.168.1.36,10.0.0.9,root,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T12:19:40Z,192.168.1.23,10.0.0.6,alice,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:20:14Z,192.168.1.15,10.0.0.18,alice,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:20:55Z,192.168.1.19,10.0.0.5,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T12:21:34Z,192.168.1.22,10.0.0.14,alice,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:22:32Z,192.168.1.14,10.0.0.2,janvi,app-server,ALLOW,INFO,Config read
+2026-11-28T12:23:25Z,192.168.1.10,10.0.0.20,janvi,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T12:24:14Z,192.168.1.14,10.0.0.16,alice,app-server,ALLOW,INFO,User session started
+2026-11-28T12:24:38Z,192.168.1.21,10.0.0.18,root,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T12:25:31Z,192.168.1.26,10.0.0.4,jaskaran,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T12:26:18Z,192.168.1.24,10.0.0.6,janvi,api-gateway,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T12:27:23Z,192.168.1.22,10.0.0.17,root,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:28:08Z,192.168.1.28,10.0.0.20,janvi,app-server,ALLOW,INFO,User session started
+2026-11-28T12:28:15Z,192.168.1.37,10.0.0.7,jaskaran,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:29:19Z,192.168.1.20,10.0.0.9,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:30:12Z,192.168.1.34,10.0.0.15,rajat,auth-service,ALLOW,INFO,User session started
+2026-11-28T12:30:20Z,192.168.1.37,10.0.0.4,admin,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:31:05Z,192.168.1.13,10.0.0.16,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:31:41Z,192.168.1.25,10.0.0.16,alice,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:32:05Z,192.168.1.23,10.0.0.18,jaskaran,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T12:32:21Z,192.168.1.16,10.0.0.3,jaskaran,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:32:34Z,192.168.1.20,10.0.0.7,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:33:38Z,192.168.1.26,10.0.0.13,janvi,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:34:36Z,192.168.1.30,10.0.0.14,rajat,auth-service,ALLOW,INFO,Config read
+2026-11-28T12:35:18Z,192.168.1.13,10.0.0.5,admin,firewall,ALLOW,INFO,Config read
+2026-11-28T12:36:04Z,192.168.1.10,10.0.0.9,janvi,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T12:36:53Z,192.168.1.12,10.0.0.7,janvi,auth-service,ALLOW,INFO,Config read
+2026-11-28T12:38:01Z,192.168.1.19,10.0.0.14,root,auth-service,ALLOW,INFO,Config read
+2026-11-28T12:39:05Z,192.168.1.39,10.0.0.10,alice,auth-service,ALLOW,INFO,API key validated
+2026-11-28T12:40:02Z,192.168.1.18,10.0.0.8,janvi,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:40:48Z,192.168.1.39,10.0.0.3,jaskaran,app-server,ALLOW,INFO,Config read
+2026-11-28T12:40:56Z,192.168.1.21,10.0.0.4,admin,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T12:41:34Z,192.168.1.33,10.0.0.3,rajat,auth-service,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T12:42:06Z,192.168.1.30,10.0.0.13,admin,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:42:12Z,192.168.1.39,10.0.0.3,rajat,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T12:42:18Z,192.168.1.27,10.0.0.17,rajat,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T12:42:38Z,192.168.1.23,10.0.0.15,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:42:57Z,192.168.1.38,10.0.0.13,janvi,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:43:08Z,192.168.1.17,10.0.0.9,rajat,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:43:17Z,192.168.1.35,10.0.0.2,alice,firewall,ALLOW,INFO,User session started
+2026-11-28T12:43:28Z,192.168.1.14,10.0.0.16,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T12:44:16Z,192.168.1.29,10.0.0.9,janvi,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:44:35Z,192.168.1.31,10.0.0.4,rajat,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:45:24Z,192.168.1.38,10.0.0.9,admin,api-gateway,ALLOW,INFO,Config read
+2026-11-28T12:46:05Z,192.168.1.37,10.0.0.9,root,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T12:47:13Z,192.168.1.13,10.0.0.3,janvi,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T12:47:27Z,192.168.1.16,10.0.0.6,root,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T12:47:57Z,192.168.1.13,10.0.0.13,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:48:57Z,192.168.1.30,10.0.0.16,rajat,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T12:49:35Z,192.168.1.18,10.0.0.20,admin,api-gateway,ALLOW,INFO,User session started
+2026-11-28T12:50:14Z,192.168.1.37,10.0.0.14,admin,auth-service,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T12:51:14Z,192.168.1.11,10.0.0.9,jaskaran,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T12:52:13Z,192.168.1.27,10.0.0.3,alice,api-gateway,ALLOW,INFO,Config read
+2026-11-28T12:53:01Z,192.168.1.39,10.0.0.2,root,api-gateway,ALLOW,INFO,Config read
+2026-11-28T12:53:32Z,192.168.1.34,10.0.0.2,janvi,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T12:53:43Z,192.168.1.35,10.0.0.5,root,app-server,ALLOW,INFO,Config read
+2026-11-28T12:54:46Z,192.168.1.23,10.0.0.20,alice,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T12:55:49Z,192.168.1.33,10.0.0.9,jaskaran,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T12:56:28Z,192.168.1.12,10.0.0.9,root,api-gateway,ALLOW,INFO,Config read
+2026-11-28T12:57:22Z,192.168.1.11,10.0.0.10,janvi,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T12:57:27Z,192.168.1.13,10.0.0.11,root,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T12:58:27Z,192.168.1.24,10.0.0.2,admin,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T12:59:16Z,192.168.1.25,10.0.0.19,jaskaran,app-server,ALLOW,INFO,Config read
+2026-11-28T12:59:30Z,192.168.1.18,10.0.0.19,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T13:00:00Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:03Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:06Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:07Z,192.168.1.34,10.0.0.10,janvi,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:00:09Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:12Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:15Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:18Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:21Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:24Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:27Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:30Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:33Z,192.168.1.14,10.0.0.3,jaskaran,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:00:33Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:36Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:39Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:42Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:45Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:48Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:51Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:54Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:00:57Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:00Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:03Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:06Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:09Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:12Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:15Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:18Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:21Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:24Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:27Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:30Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:33Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:36Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:39Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:41Z,192.168.1.37,10.0.0.16,root,api-gateway,ALLOW,INFO,Config read
+2026-11-28T13:01:42Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:45Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:48Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:51Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:54Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:01:57Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:00Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:03Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:06Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:09Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:12Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:14Z,192.168.1.11,10.0.0.10,janvi,auth-service,ALLOW,INFO,Config read
+2026-11-28T13:02:15Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:18Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:21Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:23Z,192.168.1.29,10.0.0.9,janvi,auth-service,ALLOW,INFO,Config read
+2026-11-28T13:02:24Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:27Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:30Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:33Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:36Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:39Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:42Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:45Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:48Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:51Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:54Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:02:57Z,162.142.125.9,10.0.0.5,root,auth-service,LOGIN_FAILED,WARNING,Invalid credentials
+2026-11-28T13:03:23Z,192.168.1.13,10.0.0.18,rajat,firewall,ALLOW,INFO,API key validated
+2026-11-28T13:04:14Z,192.168.1.36,10.0.0.15,rajat,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:04:21Z,192.168.1.20,10.0.0.13,janvi,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:05:02Z,192.168.1.29,10.0.0.2,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T13:05:25Z,192.168.1.39,10.0.0.20,rajat,auth-service,ALLOW,INFO,API key validated
+2026-11-28T13:06:34Z,192.168.1.32,10.0.0.18,root,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:06:42Z,192.168.1.31,10.0.0.6,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:07:50Z,192.168.1.28,10.0.0.19,alice,app-server,ALLOW,INFO,Config read
+2026-11-28T13:08:00Z,192.168.1.29,10.0.0.17,alice,app-server,ALLOW,INFO,API key validated
+2026-11-28T13:08:28Z,192.168.1.36,10.0.0.20,janvi,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:09:18Z,192.168.1.17,10.0.0.16,janvi,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:10:14Z,192.168.1.21,10.0.0.4,janvi,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T13:11:19Z,192.168.1.29,10.0.0.9,admin,app-server,ALLOW,INFO,Config read
+2026-11-28T13:11:39Z,192.168.1.39,10.0.0.19,jaskaran,app-server,ALLOW,INFO,Config read
+2026-11-28T13:12:16Z,192.168.1.35,10.0.0.11,janvi,api-gateway,ALLOW,INFO,User session started
+2026-11-28T13:13:12Z,192.168.1.23,10.0.0.18,jaskaran,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:14:14Z,192.168.1.10,10.0.0.7,rajat,app-server,ALLOW,INFO,Config read
+2026-11-28T13:15:18Z,192.168.1.33,10.0.0.5,jaskaran,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T13:15:43Z,192.168.1.12,10.0.0.6,root,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T13:16:03Z,192.168.1.22,10.0.0.19,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T13:16:50Z,192.168.1.28,10.0.0.5,alice,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T13:17:39Z,192.168.1.24,10.0.0.15,alice,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T13:18:44Z,192.168.1.32,10.0.0.6,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:18:48Z,192.168.1.28,10.0.0.20,janvi,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T13:19:48Z,192.168.1.15,10.0.0.18,alice,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:20:30Z,192.168.1.25,10.0.0.12,rajat,app-server,ALLOW,INFO,API key validated
+2026-11-28T13:21:23Z,192.168.1.20,10.0.0.7,jaskaran,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:22:33Z,192.168.1.18,10.0.0.20,root,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T13:23:13Z,192.168.1.15,10.0.0.5,janvi,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T13:23:45Z,192.168.1.38,10.0.0.7,janvi,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:24:24Z,192.168.1.14,10.0.0.5,jaskaran,firewall,ALLOW,INFO,Config read
+2026-11-28T13:24:33Z,192.168.1.38,10.0.0.19,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:24:40Z,192.168.1.21,10.0.0.8,janvi,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T13:25:00Z,192.168.1.36,10.0.0.16,janvi,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:25:59Z,192.168.1.25,10.0.0.10,rajat,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T13:26:17Z,192.168.1.21,10.0.0.4,alice,firewall,ALLOW,INFO,API key validated
+2026-11-28T13:26:41Z,192.168.1.26,10.0.0.12,janvi,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T13:27:25Z,192.168.1.38,10.0.0.3,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:27:33Z,192.168.1.30,10.0.0.2,jaskaran,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T13:28:02Z,192.168.1.18,10.0.0.17,jaskaran,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T13:29:09Z,192.168.1.19,10.0.0.6,jaskaran,auth-service,ALLOW,INFO,User session started
+2026-11-28T13:30:08Z,192.168.1.12,10.0.0.17,root,firewall,ALLOW,INFO,User session started
+2026-11-28T13:31:05Z,192.168.1.32,10.0.0.10,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T13:31:53Z,192.168.1.25,10.0.0.18,alice,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:32:34Z,192.168.1.31,10.0.0.17,admin,app-server,ALLOW,INFO,Config read
+2026-11-28T13:33:39Z,192.168.1.19,10.0.0.5,jaskaran,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:34:40Z,192.168.1.20,10.0.0.9,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:35:43Z,192.168.1.20,10.0.0.5,janvi,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:36:49Z,192.168.1.29,10.0.0.15,alice,firewall,ALLOW,INFO,API key validated
+2026-11-28T13:37:27Z,192.168.1.26,10.0.0.8,admin,auth-service,ALLOW,INFO,API key validated
+2026-11-28T13:38:11Z,192.168.1.23,10.0.0.14,admin,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T13:38:21Z,192.168.1.18,10.0.0.17,alice,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T13:38:30Z,192.168.1.19,10.0.0.16,admin,firewall,ALLOW,INFO,Config read
+2026-11-28T13:39:00Z,192.168.1.34,10.0.0.5,root,api-gateway,ALLOW,INFO,Config read
+2026-11-28T13:39:06Z,192.168.1.33,10.0.0.2,admin,auth-service,ALLOW,INFO,API key validated
+2026-11-28T13:39:18Z,192.168.1.30,10.0.0.3,root,firewall,ALLOW,INFO,Config read
+2026-11-28T13:39:47Z,192.168.1.15,10.0.0.19,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:40:38Z,192.168.1.20,10.0.0.15,jaskaran,firewall,ALLOW,INFO,User session started
+2026-11-28T13:40:44Z,192.168.1.34,10.0.0.18,rajat,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T13:41:08Z,192.168.1.19,10.0.0.11,rajat,firewall,ALLOW,INFO,User session started
+2026-11-28T13:41:46Z,192.168.1.33,10.0.0.5,admin,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T13:42:24Z,192.168.1.37,10.0.0.4,rajat,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T13:42:29Z,192.168.1.33,10.0.0.19,root,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T13:43:23Z,192.168.1.16,10.0.0.11,janvi,app-server,ALLOW,INFO,API key validated
+2026-11-28T13:44:02Z,192.168.1.24,10.0.0.8,rajat,api-gateway,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T13:44:43Z,192.168.1.23,10.0.0.4,jaskaran,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:45:23Z,192.168.1.39,10.0.0.19,root,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T13:46:30Z,192.168.1.33,10.0.0.14,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T13:46:37Z,192.168.1.22,10.0.0.9,admin,api-gateway,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T13:46:54Z,192.168.1.30,10.0.0.11,janvi,firewall,ALLOW,INFO,User session started
+2026-11-28T13:47:19Z,192.168.1.16,10.0.0.17,root,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:48:14Z,192.168.1.29,10.0.0.17,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:48:50Z,192.168.1.23,10.0.0.11,alice,api-gateway,ALLOW,INFO,User session started
+2026-11-28T13:49:35Z,192.168.1.32,10.0.0.20,root,app-server,ALLOW,INFO,API key validated
+2026-11-28T13:50:05Z,192.168.1.34,10.0.0.19,admin,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T13:50:39Z,192.168.1.20,10.0.0.16,alice,app-server,ALLOW,INFO,User session started
+2026-11-28T13:51:37Z,192.168.1.32,10.0.0.4,admin,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:52:47Z,192.168.1.33,10.0.0.5,jaskaran,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T13:52:55Z,192.168.1.38,10.0.0.15,admin,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T13:53:52Z,192.168.1.22,10.0.0.2,janvi,auth-service,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T13:54:30Z,192.168.1.26,10.0.0.12,root,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T13:55:11Z,192.168.1.26,10.0.0.8,root,api-gateway,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:56:14Z,192.168.1.16,10.0.0.12,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T13:57:18Z,192.168.1.10,10.0.0.12,admin,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T13:57:30Z,192.168.1.10,10.0.0.11,alice,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T13:57:46Z,192.168.1.27,10.0.0.16,janvi,auth-service,ALLOW,INFO,Config read
+2026-11-28T13:58:49Z,192.168.1.29,10.0.0.7,rajat,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T13:58:54Z,192.168.1.39,10.0.0.8,janvi,api-gateway,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T13:59:37Z,192.168.1.21,10.0.0.14,janvi,firewall,ALLOW,INFO,Config read
+2026-11-28T14:00:00Z,192.168.1.13,10.0.0.8,janvi,firewall,ALLOW,INFO,Config read
+2026-11-28T14:00:17Z,192.168.1.14,10.0.0.18,root,app-server,ALLOW,INFO,Config read
+2026-11-28T14:00:56Z,192.168.1.35,10.0.0.17,jaskaran,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:01:27Z,192.168.1.12,10.0.0.6,jaskaran,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T14:02:12Z,192.168.1.12,10.0.0.3,jaskaran,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T14:03:16Z,192.168.1.20,10.0.0.11,root,auth-service,ALLOW,INFO,Config read
+2026-11-28T14:04:10Z,192.168.1.22,10.0.0.14,alice,app-server,ALLOW,INFO,API key validated
+2026-11-28T14:05:20Z,192.168.1.20,10.0.0.18,rajat,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T14:05:59Z,192.168.1.32,10.0.0.6,admin,app-server,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T14:06:35Z,192.168.1.31,10.0.0.5,root,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:06:42Z,192.168.1.37,10.0.0.13,admin,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:07:10Z,192.168.1.22,10.0.0.13,jaskaran,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:08:00Z,192.168.1.26,10.0.0.8,rajat,api-gateway,ALLOW,INFO,User session started
+2026-11-28T14:08:51Z,192.168.1.39,10.0.0.10,root,auth-service,ALLOW,INFO,User session started
+2026-11-28T14:09:30Z,192.168.1.30,10.0.0.17,admin,auth-service,ALLOW,INFO,API key validated
+2026-11-28T14:09:41Z,192.168.1.28,10.0.0.2,alice,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T14:10:07Z,192.168.1.25,10.0.0.19,rajat,auth-service,ALLOW,INFO,User session started
+2026-11-28T14:10:30Z,192.168.1.32,10.0.0.7,jaskaran,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T14:10:41Z,192.168.1.24,10.0.0.3,janvi,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:10:47Z,192.168.1.20,10.0.0.12,alice,firewall,ALLOW,INFO,Config read
+2026-11-28T14:10:52Z,192.168.1.31,10.0.0.14,admin,auth-service,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:12:00Z,192.168.1.14,10.0.0.10,rajat,firewall,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T14:12:39Z,192.168.1.29,10.0.0.8,alice,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T14:12:43Z,192.168.1.19,10.0.0.10,root,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T14:13:46Z,192.168.1.28,10.0.0.4,root,app-server,ALLOW,INFO,User session started
+2026-11-28T14:14:01Z,192.168.1.15,10.0.0.4,jaskaran,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:14:06Z,192.168.1.16,10.0.0.13,admin,auth-service,ALLOW,INFO,API key validated
+2026-11-28T14:14:34Z,192.168.1.33,10.0.0.6,janvi,auth-service,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T14:15:14Z,192.168.1.15,10.0.0.10,jaskaran,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:15:42Z,192.168.1.18,10.0.0.8,jaskaran,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T14:16:42Z,192.168.1.18,10.0.0.4,admin,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T14:17:52Z,192.168.1.24,10.0.0.7,rajat,app-server,ALLOW,INFO,Config read
+2026-11-28T14:18:22Z,192.168.1.32,10.0.0.15,janvi,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T14:19:30Z,192.168.1.27,10.0.0.10,rajat,firewall,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:20:33Z,192.168.1.18,10.0.0.3,rajat,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:21:36Z,192.168.1.28,10.0.0.12,janvi,app-server,ALLOW,INFO,API key validated
+2026-11-28T14:21:53Z,192.168.1.30,10.0.0.13,rajat,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T14:22:39Z,192.168.1.20,10.0.0.5,jaskaran,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:23:42Z,192.168.1.27,10.0.0.7,rajat,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T14:24:41Z,192.168.1.33,10.0.0.14,admin,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T14:25:32Z,192.168.1.29,10.0.0.12,admin,app-server,ALLOW,INFO,User session started
+2026-11-28T14:26:05Z,192.168.1.34,10.0.0.18,rajat,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T14:27:00Z,192.168.1.28,10.0.0.2,jaskaran,firewall,ALLOW,INFO,Config read
+2026-11-28T14:27:29Z,192.168.1.28,10.0.0.6,jaskaran,api-gateway,ALLOW,INFO,User session started
+2026-11-28T14:28:12Z,192.168.1.35,10.0.0.6,janvi,app-server,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:29:14Z,192.168.1.10,10.0.0.6,jaskaran,firewall,ALLOW,INFO,API key validated
+2026-11-28T14:29:28Z,192.168.1.15,10.0.0.9,jaskaran,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T14:30:03Z,192.168.1.14,10.0.0.19,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:30:51Z,192.168.1.13,10.0.0.17,root,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:31:43Z,192.168.1.36,10.0.0.16,alice,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:32:03Z,192.168.1.20,10.0.0.6,admin,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T14:33:01Z,192.168.1.29,10.0.0.14,root,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:33:08Z,192.168.1.17,10.0.0.7,jaskaran,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T14:34:16Z,192.168.1.36,10.0.0.2,root,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T14:34:49Z,192.168.1.14,10.0.0.17,jaskaran,auth-service,ALLOW,INFO,API key validated
+2026-11-28T14:35:48Z,192.168.1.12,10.0.0.12,admin,firewall,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:36:28Z,192.168.1.19,10.0.0.14,alice,app-server,ALLOW,INFO,API key validated
+2026-11-28T14:37:25Z,192.168.1.15,10.0.0.7,admin,auth-service,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T14:38:13Z,192.168.1.31,10.0.0.5,alice,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:38:57Z,192.168.1.14,10.0.0.20,root,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T14:40:03Z,192.168.1.30,10.0.0.14,admin,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:40:40Z,192.168.1.33,10.0.0.5,root,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:41:26Z,192.168.1.37,10.0.0.19,janvi,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T14:42:19Z,192.168.1.37,10.0.0.4,jaskaran,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T14:42:56Z,192.168.1.16,10.0.0.18,root,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T14:43:59Z,192.168.1.19,10.0.0.3,rajat,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T14:44:09Z,192.168.1.38,10.0.0.13,janvi,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T14:44:50Z,192.168.1.34,10.0.0.2,root,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T14:45:39Z,192.168.1.23,10.0.0.2,admin,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T14:45:47Z,192.168.1.29,10.0.0.5,janvi,auth-service,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:46:13Z,192.168.1.12,10.0.0.19,rajat,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T14:47:20Z,192.168.1.23,10.0.0.10,janvi,app-server,ALLOW,INFO,Token refreshed
+2026-11-28T14:48:22Z,192.168.1.11,10.0.0.4,janvi,api-gateway,ALLOW,INFO,File uploaded to S3
+2026-11-28T14:48:38Z,192.168.1.22,10.0.0.18,alice,auth-service,ALLOW,INFO,Token refreshed
+2026-11-28T14:49:20Z,192.168.1.23,10.0.0.14,rajat,firewall,ALLOW,INFO,Token refreshed
+2026-11-28T14:49:34Z,192.168.1.36,10.0.0.15,rajat,firewall,ALLOW,INFO,API key validated
+2026-11-28T14:50:43Z,192.168.1.27,10.0.0.9,alice,auth-service,ALLOW,INFO,Config read
+2026-11-28T14:51:47Z,192.168.1.16,10.0.0.15,janvi,firewall,ALLOW,INFO,Config read
+2026-11-28T14:51:56Z,192.168.1.29,10.0.0.14,jaskaran,api-gateway,ALLOW,INFO,User session started
+2026-11-28T14:52:52Z,192.168.1.16,10.0.0.2,admin,firewall,ALLOW,INFO,API key validated
+2026-11-28T14:53:55Z,192.168.1.29,10.0.0.12,rajat,firewall,ALLOW,INFO,User session started
+2026-11-28T14:54:40Z,192.168.1.17,10.0.0.4,root,api-gateway,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T14:55:37Z,192.168.1.30,10.0.0.12,root,app-server,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T14:55:42Z,192.168.1.20,10.0.0.12,janvi,api-gateway,LOGIN_SUCCESS,INFO,File uploaded to S3
+2026-11-28T14:56:45Z,192.168.1.37,10.0.0.17,jaskaran,firewall,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T14:57:40Z,192.168.1.11,10.0.0.20,rajat,app-server,ALLOW,INFO,User session started
+2026-11-28T14:58:10Z,192.168.1.33,10.0.0.18,janvi,api-gateway,ALLOW,INFO,API key validated
+2026-11-28T14:59:11Z,192.168.1.31,10.0.0.16,rajat,firewall,ALLOW,INFO,Config read
+2026-11-28T15:00:00Z,192.168.1.28,10.0.0.15,admin,auth-service,ALLOW,INFO,Config read
+2026-11-28T15:01:06Z,192.168.1.17,10.0.0.14,root,firewall,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T15:01:25Z,192.168.1.13,10.0.0.14,jaskaran,firewall,ALLOW,INFO,Config read
+2026-11-28T15:02:06Z,192.168.1.15,10.0.0.7,alice,app-server,LOGIN_SUCCESS,INFO,API key validated
+2026-11-28T15:02:37Z,192.168.1.23,10.0.0.10,janvi,api-gateway,ALLOW,INFO,Token refreshed
+2026-11-28T15:03:21Z,192.168.1.26,10.0.0.19,root,app-server,ALLOW,INFO,Scheduled backup completed
+2026-11-28T15:04:28Z,192.168.1.34,10.0.0.16,janvi,app-server,ALLOW,INFO,File uploaded to S3
+2026-11-28T15:05:23Z,192.168.1.19,10.0.0.2,root,api-gateway,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T15:05:49Z,192.168.1.31,10.0.0.5,admin,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T15:06:17Z,192.168.1.30,10.0.0.2,root,firewall,ALLOW,INFO,Config read
+2026-11-28T15:07:25Z,192.168.1.12,10.0.0.20,alice,app-server,ALLOW,INFO,API key validated
+2026-11-28T15:08:00Z,192.168.1.15,10.0.0.20,alice,app-server,ALLOW,INFO,API key validated
+2026-11-28T15:08:06Z,192.168.1.33,10.0.0.14,root,firewall,ALLOW,INFO,Scheduled backup completed
+2026-11-28T15:08:57Z,192.168.1.33,10.0.0.9,jaskaran,app-server,ALLOW,INFO,API key validated
+2026-11-28T15:09:17Z,192.168.1.19,10.0.0.4,rajat,firewall,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T15:09:52Z,192.168.1.31,10.0.0.16,jaskaran,firewall,LOGIN_SUCCESS,INFO,Config read
+2026-11-28T15:10:10Z,192.168.1.35,10.0.0.12,jaskaran,firewall,LOGIN_SUCCESS,INFO,Token refreshed
+2026-11-28T15:10:22Z,192.168.1.10,10.0.0.3,alice,app-server,LOGIN_SUCCESS,INFO,Scheduled backup completed
+2026-11-28T15:10:35Z,192.168.1.35,10.0.0.15,janvi,auth-service,ALLOW,INFO,Scheduled backup completed
+2026-11-28T15:11:40Z,192.168.1.36,10.0.0.3,janvi,app-server,ALLOW,INFO,API key validated
+2026-11-28T15:12:35Z,192.168.1.32,10.0.0.18,alice,app-server,LOGIN_SUCCESS,INFO,User session started
+2026-11-28T15:12:52Z,192.168.1.14,10.0.0.10,root,auth-service,ALLOW,INFO,API key validated
+2026-11-28T15:30:00Z,141.98.11.150,10.0.0.9,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:30:03Z,141.98.11.150,10.0.0.3,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:30:04Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
+2026-11-28T15:30:10Z,141.98.11.150,10.0.0.19,unknown,firewall,BLOCKED,HIGH,Blocked SSH probe
+2026-11-28T15:30:12Z,141.98.11.150,10.0.0.9,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:30:12Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:30:16Z,141.98.11.150,10.0.0.19,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:30:18Z,141.98.11.150,10.0.0.11,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
+2026-11-28T15:30:20Z,141.98.11.150,10.0.0.16,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:30:22Z,141.98.11.150,10.0.0.10,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:30:32Z,141.98.11.150,10.0.0.7,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:30:35Z,141.98.11.150,10.0.0.4,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:30:36Z,141.98.11.150,10.0.0.20,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:30:54Z,141.98.11.150,10.0.0.7,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:31:00Z,141.98.11.150,10.0.0.7,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:31:03Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:08Z,141.98.11.150,10.0.0.18,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:31:12Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:31:14Z,141.98.11.150,10.0.0.4,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
+2026-11-28T15:31:15Z,141.98.11.150,10.0.0.7,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:31:16Z,141.98.11.150,10.0.0.5,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:18Z,141.98.11.150,10.0.0.11,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:22Z,141.98.11.150,10.0.0.3,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:24Z,141.98.11.150,10.0.0.9,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:24Z,141.98.11.150,10.0.0.11,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:26Z,141.98.11.150,10.0.0.17,unknown,firewall,BLOCKED,HIGH,Port scan detected
+2026-11-28T15:31:28Z,141.98.11.150,10.0.0.18,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:31:30Z,141.98.11.150,10.0.0.18,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:31:32Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,HIGH,Blocked SSH probe
+2026-11-28T15:31:36Z,141.98.11.150,10.0.0.16,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:31:39Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:48Z,141.98.11.150,10.0.0.17,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:31:48Z,141.98.11.150,10.0.0.18,unknown,firewall,BLOCKED,HIGH,Blocked SSH probe
+2026-11-28T15:31:50Z,141.98.11.150,10.0.0.20,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:31:56Z,141.98.11.150,10.0.0.16,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:32:00Z,141.98.11.150,10.0.0.7,unknown,firewall,BLOCKED,HIGH,Port scan detected
+2026-11-28T15:32:00Z,141.98.11.150,10.0.0.15,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:32:10Z,141.98.11.150,10.0.0.2,unknown,firewall,BLOCKED,HIGH,Blocked SSH probe
+2026-11-28T15:32:16Z,141.98.11.150,10.0.0.2,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:32:24Z,141.98.11.150,10.0.0.4,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:32:32Z,141.98.11.150,10.0.0.17,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:32:35Z,141.98.11.150,10.0.0.3,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:32:36Z,141.98.11.150,10.0.0.15,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:32:55Z,141.98.11.150,10.0.0.12,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
+2026-11-28T15:32:56Z,141.98.11.150,10.0.0.15,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
+2026-11-28T15:33:00Z,141.98.11.150,10.0.0.14,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:33:06Z,141.98.11.150,10.0.0.20,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:33:15Z,141.98.11.150,10.0.0.17,unknown,firewall,BLOCKED,HIGH,Blocked SSH probe
+2026-11-28T15:33:24Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:33:27Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:33:36Z,141.98.11.150,10.0.0.18,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:33:50Z,141.98.11.150,10.0.0.9,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:34:00Z,141.98.11.150,10.0.0.20,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:34:05Z,141.98.11.150,10.0.0.8,unknown,firewall,BLOCKED,HIGH,Blocked SSH probe
+2026-11-28T15:34:10Z,141.98.11.150,10.0.0.9,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:34:12Z,141.98.11.150,10.0.0.13,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:34:25Z,141.98.11.150,10.0.0.15,unknown,firewall,BLOCKED,CRITICAL,Privilege escalation attempt
+2026-11-28T15:34:30Z,141.98.11.150,10.0.0.11,unknown,firewall,BLOCKED,HIGH,Port scan detected
+2026-11-28T15:34:42Z,141.98.11.150,10.0.0.18,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:35:05Z,141.98.11.150,10.0.0.6,unknown,firewall,BLOCKED,CRITICAL,Port scan detected
+2026-11-28T15:35:12Z,141.98.11.150,10.0.0.2,unknown,firewall,BLOCKED,HIGH,Port scan detected
+2026-11-28T15:35:30Z,141.98.11.150,10.0.0.6,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:35:36Z,141.98.11.150,10.0.0.12,unknown,firewall,BLOCKED,CRITICAL,Blocked SSH probe
+2026-11-28T15:35:42Z,141.98.11.150,10.0.0.12,unknown,firewall,BLOCKED,HIGH,Port scan detected
+2026-11-28T15:35:48Z,141.98.11.150,10.0.0.4,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
+2026-11-28T15:35:54Z,141.98.11.150,10.0.0.4,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:36:18Z,141.98.11.150,10.0.0.15,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:36:24Z,141.98.11.150,10.0.0.11,unknown,firewall,BLOCKED,HIGH,Privilege escalation attempt
+2026-11-28T15:36:42Z,141.98.11.150,10.0.0.12,unknown,firewall,BLOCKED,CRITICAL,Unauthorized access attempt to /admin
+2026-11-28T15:36:48Z,141.98.11.150,10.0.0.13,unknown,firewall,BLOCKED,HIGH,Unauthorized access attempt to /admin
